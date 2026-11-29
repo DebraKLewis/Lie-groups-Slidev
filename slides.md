@@ -284,10 +284,6 @@ src: LieGroupsSlides/matrix_elements.md
 ---
 
 ---
-src: LieGroupsSlides/root_systems_classification.md
----
-
----
 src: LieGroupsSlides/characters_lead-in_slides.md
 ---
 
@@ -298,6 +294,11 @@ src: LieGroupsSlides/characters.md
 ---
 src: LieGroupsSlides/chars.md
 ---
+
+---
+src: LieGroupsSlides/root_systems_classification.md
+---
+
 -->
 
 ---

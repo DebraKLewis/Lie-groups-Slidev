@@ -1,173 +1,4 @@
-<!--
-## $\mathfrak{g}$ semisimple $\ \ \Longrightarrow \ \ \exists \ {}$ compact group with Lie algebra $\mathfrak{g}$
 
-We've showed that 
-- $\ \ \fg$ semisimple $\quad \Longrightarrow \quad \fg\ {}$ is the Lie algebra of $\ \text{Aut}(\fg)$
-
-- $\ \ \text{Aut}(\fg)\ {}$ is a closed Lie subgroup of $\ GL(\fg)$. 
-
-Lie's Theorems guarantee existence of a connected Lie group $G$ with algebra $\fg$.
-
-$\Ad(G)\ {}$ is the connected component of $\ \text{Aut}(\fg)\ {}$ containing the identity so it suffices to show that $\Ad(G)$ is compact.
-
-***Claim:*** $\kappa_\fg$ is invariant w.r.t. inner automorphisms $\ \Ad_g, \ g \in G. \ {}$
-
----
-
-$$\eqa{
-\Ad_g(\ad_\xi(\eta)) &= \Ad_g([\xi, \eta]) \\
-&= [\Ad_g(\xi), \Ad_g(\eta)]) \\
-&= \ad_{\Ad_g(\xi)}(\Ad_g(\eta))
-}
-$$
-$\forall \ \xi, \eta \in \fg$, i.e. 
-$$
-\ad_{\Ad_g(\xi)}\, \Ad_g  = \Ad_g \,\ad_\xi. 
-$$
-
-Equivalently, 
-$$\ad_{\Ad_g(\xi)}  = \Ad_g \, \ad_\xi \, \Ad_{g^{-1}}, \ {}$$ 
-and hence
-$$\eqa{
-\kappa_\fg(\Ad_g(\xi), \Ad_g(\eta)) &= \tr(\ad_{\Ad_g(\xi)}\, \ad_{\Ad_g(\eta)}) \\
-&= \tr(\Ad_g \,\ad_\xi \,\Ad_{g^{-1}} \,\Ad_g \,\ad_\eta\, \Ad_{g^{-1}}) \\
-%&= \tr (\ad_\xi \,\ad_\eta) \\
-&= \kappa_\fg(\xi, \eta).
-}
-$$
-
----
-
-Negative-definiteness of $\ \kappa_\fg \ \Longrightarrow \ - \kappa_\fg\ {}$ is an $\Ad(G)$-invariant inner product on $\fg,\ {}$ so 
-$$
-\Ad(G) \subseteq O(\fg),
-$$
-the group of orthogonal transformations of $\fg$. 
-
-Since $\ \text{Aut}(\fg)\ {}$ is closed in $\ GL(\fg), \ {}$ and $\ \Ad(G) \, {}$ is a  connected component of $\, \text{Aut}(\fg),$ compactness of $\ \Ad(G)\ {}$ follows from that of $\ O(\fg). \ {}$ 
-
-
----
-
-*Sidebar:* $O(\fg)$ is compact.
-
-A choice of orthonormal basis for $\fg$ determines an isomorphism of $\ O(\fg)\ {}$ with $\ O(n, \R), \ {}$ where $n = \text{dim} \, \fg$.
-
-$O(n, \R)\ {}$ is the preimage of $\ \idm_{\!n}\ {}$ w.r.t. $\ A \mapsto A^TA, \ {}$  so  $O(n, \R)\ {}$ is closed.
-
-$A \in O(n, \R) \ {}$ satisfies 
-$$\eqa{|A|^2 &= \textstyle{\sum_{j, k = 1}^\ell } a_{jk}^2 \\
-&= \tr{A^T A} \\
-&= \tr(\idm_{\!n}) \\
-&= n,
-}
-$$
-where $|A|$ is the usual norm on $\ gl(n, \R) \approx \R^{n \times n}$, so $\ O(n, \R)\ {}$ is bounded, 
-$\Longrightarrow \ O(n, \R)\ {}$ is  compact. 
-
----
-
-## Generalized Jordan decomposition
-
-Let $\fg$ be a complex semisimple Lie algebra, and $\, \xi \in \fg$.
-
-The generalized eigenspace decomposition of $\fg$ w.r.t. $\ad_\xi$ is
-$$
-\fg = \oplus_{λ ∈ \Lambda(\xi)} \fg_λ,
-$$
-where $\ \Lambda(\xi)\ {}$ is the set of eigenvalues of $\ \ad_\xi, \ {}$ and
-$$
-\setdef {\fg_λ} \eta \fg {(\ad_\xi − λ \, \text{id}_\fg)^n(\eta) = 0} \quad \text{for some}\ n \in \N.
-$$
-$~$
-***Claim***: $\lambda, \mu \in \Lambda(\xi) \ \Longrightarrow$ 
-$$
-[\fg_λ, \fg_µ] ⊆ \fg_{λ+µ}.
-$$
-
-*Verify:*  $\, \ad_\xi \in \derg \quad \Longrightarrow$
-$$
-(\ad_\xi − (λ + µ) \text{id}_\fg)[\eta, \zeta] = [\ad_\xi(\eta) − λ \, \eta, \zeta] + [\eta,\ad_\xi(\zeta) − µ \, \zeta].
-$$
-
----
-
-Repeated application of $\ \ad_\xi − (λ + µ) \text{id}_\fg\ {}$ yields
-$$
-(\ad_\xi − (λ + µ) \text{id}_\fg)^n[\eta, \zeta] 
-= \sum_{k = 0}^n \begin{pmatrix}n \\ k \end{pmatrix} 
-[(\ad_\xi − λ \, \text{id}_\fg)^k \eta, (\ad_\xi − µ\,\text{id}_\fg)^{n - k}\zeta].
-$$
-
-$\eta ∈ \fg_λ \ {}$ and $\ \zeta ∈ \fg_µ \ \Longrightarrow$ 
-$$
-(\ad_\xi − λ − µ)^n[\eta, \zeta] = 0 
-\qquad \text{if} \qquad n > \text{dim} \, \fg_λ + \text{dim} \, \fg_µ,
-$$
-so $\ [\eta, \zeta] \in\fg_{λ+µ}$.
-$~$
-***Claim***: $\exists \ \xi_s, \xi_n \in \fg\ {}$ such that the semisimple and nilpotent components of the Jordan decomposition of $\,\ad_\xi \, {}$ satisfy
-$$
- (\ad_\xi)_s = \ad_{\xi_s} \sands (\ad_\xi)_n = \ad_{\xi_n}.
- $$
-
-*Verify:* Since $\ (\ad_\xi)_s \ {}$ is the diagonalizable component of $\ \ad_\xi$,
-$$
-(\ad_\xi)_s|_{\fg_λ}= λ \, \text{id}_{\fg_λ} \qquad \forall \ \lambda \in \Lambda(\xi). 
-$$
-
----
-
-Consider $\ \eta ∈ \fg_λ\ {}$ and $\ \zeta ∈ \fg_µ$.
-
-$[\eta, \zeta] ∈ \fg_{λ+µ} \quad \Longrightarrow$
-$$\eqa{
-(\ad_\xi)_s([\eta, \zeta]) &= (λ + µ) [\eta, \zeta] \\
-&= [λ\,\eta, \zeta] + [\eta, µ\,\zeta] \\
-&= [(\ad_\xi)_s(\eta), \zeta] + [\eta, (\ad_\xi)_s(\zeta)]
-}
-$$
-Linearity of $\ (\ad_\xi)_s \ \Longrightarrow$ 
-$$
-(\ad_\xi)_s ∈ \derg = \ad(\fg).
-$$
-$~$
-Semisimplicity of $\fg \ \Longrightarrow \ \derg = \ad(\fg).\ {}$ 
-$~$
-Let $\xi_s$ be such that $\ ((\ad_\xi)_s = \ad_{\xi_s}$ and set 
-$$
-\xi_n = \xi - \xi_s.
-$$
-
----
-
-Uniqueness of $\xi_s$ and $\xi_n$ follows from uniqueness of the Jordan decomposition, since
-$$
-%\xi_s + \xi_n = \xi_s′ + \xi_n′
-\ad_{\xi_s} = (\ad_\xi)_s = \ad_{\xi_s'}
-\quad \Longrightarrow \quad
-\xi_s - \xi_s' \in \ker{\ad} = \fz(\fg),
-$$
-and semisimplicity of $\ \fg \Longrightarrow \fz(\fg) = \triv.$
-$~$
-Note that
-$$\eqa{
-  \ad_\xi(\eta) = 0 \ &\Longrightarrow \ \eta \in \fg_0 \\
- &\Longrightarrow \  (\ad_\xi)_s (\eta) = 0,
-}
-$$
-and hence
-$$
-(\ad_\xi)_n (\eta) = \ad_{\xi - \xi_s}(\eta) = \ad_\xi(\eta) - (\ad_\xi)_s (\eta) = 0.
-$$
-$~$
-The block structure of $\ad_\xi \ \Longrightarrow \ {}$
-$$
-\ad_{[\xi_s, \xi_n]} = [\ad_{\xi_s}, \ad_{\xi_n}] = 0, \qquad
-\text{and hence} \qquad  [\xi_s, \xi_n] = 0.
-$$
-
--->
 
 ### Toral subalgebras
 
@@ -311,22 +142,6 @@ the Jordan decomposition $\ \Longrightarrow\ {}$ every element of $\fg$ is nilpo
 Existence of nonzero semisimple elements implies that semisimple Lie algebras have nontrivial toral subalgebras.
 $\fg$ finite dimensional $\ \ \Longrightarrow\ \ \exists \ {}$ of a maximal toral subalgebra.
 
-<!-- A toral subalgebra is *maximal* if it isn't a proper subalgebra of another toral subalgebra. -->
-
-<!--
----
-
-### Cartan subalgebras and rank of finite-dimensional semisimple Lie algebras over $\C$
-
-A *Cartan subalgebra* is a nilpotent subalgebra $\fh$ of $\fg$ that is self-normalizing, i.e. 
-
-$$
-\fh = N_\fg(\fh) =  \{ \xi \in \fg : \ad_\xi(\fh) \subseteq \fh \}.
-$$
-
-If $\fg$ is a finite-dimensional semisimple Lie algebras over $\C$, 
-$\fh$ is a  Cartan subalgebra of $\fg \ \ \Longleftrightarrow \ \ \fh \,{}$ is a maximal toral subalgebras.
--->
 
 ---
 
@@ -339,79 +154,6 @@ All maximal toral subalgebras of $\fg$ are conjugate w.r.t. $\ \Ad(\fg), \ {}$ t
 Hence all maximal toral subalgebras of $\fg$ have the same dimension, called the *rank* of $\fg$.
 
 ---
-
-<!--
-
-***Claim***: If $\ \ft ⊆ \fg\ {}$ is a maximal toral subalgebra, then $\ft$ is self-centralizing, i.e.
-$$\fg_0 = \fz(\ft) = \ft.$$
-
-$~$
-*Verify*: $\quad{}$ If $\xi ∈ \fg_0\ {}$ has Jordan decomposition 
-
-$$
-\xi = \xi_s + \xi_n, \qquad \text{then} \qquad \xi_s, \xi_n \in \fg_0.
-$$
-$\xi_s \, {}$ semisimple $\ \Longrightarrow \ \ft ⊕ \text{span}\{\xi_s \}\ {}$ is toral.
-
-Maximality of $\, \ft \ \Longrightarrow \ \xi_s ∈ \ft$.
-
-$\xi_s \in \ft \quad \Longrightarrow \quad \ad_\xi|_{\fg_0} = \ad_{\xi_n}|_{\fg_0}$ is nilpotent. 
-
-Engel's theorem $\ \Longrightarrow \ \fg_0\, {}$ is nilpotent. 
-
-If we consider $\fg$ as a representation of $\fg_0$, the Killing form of $\fg_0$ is the restriction of the Killing form of $\fg$ to $\fg_0$, and is non-degenerate, so $\fg_0$ is reductive.
-
----
-
-$\fg_0$ nilpotent and reductive $\ \Longrightarrow \ {}$ $\fg_0$ is abelian.
-
-NTS that all elements of $\, \fg_0\, {}$ are semisimple.
-
-Consider $\xi, \eta \in \fg_0. \ {}$ 
-
-$\ad_{\xi_n} \, {}$ and $\, \fg_0\, {}$ abelian $\ \Longrightarrow\  \ad_{\xi_n} \, \ad_\eta\, {}$ is nilpotent:
-$$
-( \ad_{\xi_n})^k = 0 \quad\Longrightarrow \quad (\ad_{\xi_n} \, \ad_\eta)^k
-= (\ad_\eta)^k (\ad_{\xi_n} )^k = 0.
-$$
-Hence
-$$
-\kappa(\xi_n, \eta) = \tr(\ad_{\xi_n} \, \ad_\eta) = 0.
-$$
-
-$\kappa|_{\fg_0}\, {}$ nondegenerate implies $\xi_n = 0, \ {}$ so $\, \xi = \xi_s$ is semisimple.
-
-Since $\fg_0 = \fz(\ft)$ is toral, maximality of $\, \ft \ \Longrightarrow \ \fg_0 = \ft. \ {}$ 
-
----
-routeAlias: Cartan-subalgebras
----
-
-### Cartan subalgebras of finite-dimensional semisimple Lie algebras over $\C$
-
-A *Cartan subalgebra* is a nilpotent subalgebra $\fh$ of $\fg$ that is self-normalizing, i.e. 
-
-$$
-\fh = N_\fg(\fh) =  \{ \xi \in \fg : \ad_\xi(\fh) \subseteq \fh \}.
-$$
-
-We'll restrict our attention to finite-dimensional semisimple Lie algebras over $\C$; 
-in this context, Cartan subalgebras are the same thing as maximal toral subalgebras.
-
-Since all maximal toral subalgebras of a semisimple Lie algebra $\fg$ are conjugate w.r.t. $\ \Ad(\fg), \ {}$ the adjoint group of $\fg$.
-
-Hence all Cartan subalgebras of $\fg$ have the same dimension, called the *rank* of $\fg$.
-
-<Spacer size="5px"/>
-
-***Examples***: 
-- $\fg = \mathfrak{sl}(n, \C), \ \ft = {}$ traceless diagonal matrices.
-
-- $Z(\text{span} \{\zeta\}) \subseteq \fg,\ {}$ where $\zeta$ is a semisimple element of $\fg$  with distinct eigenvalues
-
-***Example***: $\quad \mathfrak{sl}(n, \C)\ {}$ has rank $n - 1, \ {}$ since the subalgebra of traceless diagonal matrices is a Cartan subalgebra of $\ \mathfrak{sl}(n, \C)$.
-
--->
 
 ### Roots and root spaces of a SSFDC Lie algebra $\fg$
 
@@ -533,43 +275,37 @@ $\alpha^\sharp \in \ft \ \ \Longrightarrow \ \ \alpha^\sharp$ is both semisimple
 
 Rescaling the $\zeta \in \fg_{-\alpha}$ used above, and retaining the name, we have
 $$
-\chi := [\eta, \zeta] = \frac 2 {\alpha(\alpha^\sharp)} \alpha^\sharp, \qquad \text{with} \qquad \alpha(\zeta)  = 2.
+\chi_\alpha := [\eta, \zeta] = \frac 2 {\alpha(\alpha^\sharp)} \alpha^\sharp, \qquad \text{with} \qquad \alpha(\zeta)  = 2.
 $$ 
 
-Hence $\ad_{\chi}$ has eigenvectors $\eta, \zeta, \chi$, with eigenvalues $2, -2, 0$.
+Hence $\ad_{\chi_\alpha}$ has eigenvectors $\eta, \zeta, \chi_\alpha$, with eigenvalues $2, -2, 0$.
 
-These eigenvectors determine a subalgebra $\mathfrak{sl}(2, \C)_α$ of $\fg$ isomorphic to $\mathfrak{sl}(2, \C)$.
-
-FIX UP THE REST OF THIS!
+$\Longrightarrow \ \  \{\eta, \zeta, \chi_\alpha\}$ determine a subalgebra $\mathfrak{sl}(2, \C)_α$ of $\fg$ isomorphic to $\mathfrak{sl}(2, \C)$.
 
 ---
 
-### Irreducibility of the root space representation of $\mathfrak{sl}(2, \C)_α$
+### $V = \C \, \chi_\alpha ⊕ \bigoplus_{k \in \Z, k \neq 0} \, \fg_{k\, \alpha}$ is an irreducible representation of $\mathfrak{sl}(2, \C)_α$ 
 
+$V$ has weight decomposition
 $$
-V = \C \, \chi_\alpha ⊕ \bigoplus_{k \in \Z, k \neq 0} \!\!\fg_{k\, \alpha}
-$$
-is an irreducible representation of $\mathfrak{sl}(2, \C)_α$, with weight decomposition
-$$
-V[k] = \left \{ \begin{align} 0 \ \ & \quad k \ \text{odd} \\
-\fg_{k \, \alpha} & \quad k \ \text{even} \end{align} \right.
+V[k] = \left \{ \eqa {\text{span}\{ \chi_\alpha \} & \qquad k = 0 \\
+0 \quad \ \ & \qquad k \ \text{odd} \\
+\fg_{k \, \alpha} \quad & \qquad 0 \neq k \ \text{even}} \right.
 $$
 
-$V[0] = \text{span}\{ \chi_\alpha \}$ is 1D, which implies $V$ is irreducible.
-
-(See Kirillov for proof.)
-dd
-
+See Kirillov for proof.
 <!--
+is 1D, which implies $V$ is irreducible.
+--> 
 
 ---
 
 ***Claim:***  
-- $\ \ \alpha, \beta \in \Phi \quad \Longrightarrow \quad \beta(h_\alpha) \in \Z$.
+- $\ \ \alpha, \beta \in \Phi \quad \Longrightarrow \quad \beta(\chi_\alpha) \in \Z$.
 
-- $\ \ W_\alpha: \fh^* \to \fh^*$ given by
+- $\ \ W_\alpha: \ft^* \to \ft^*$ given by
 $$
-W_\alpha(\mu) := \mu - 2 \, \mu(h_\alpha) \alpha
+W_\alpha(\mu) := \mu - 2 \, \mu(\chi_\alpha) \alpha
 $$
 $\qquad{}$ is a reflection, and takes roots to roots.
 
@@ -578,92 +314,373 @@ In particular, $\alpha \in \Phi \quad \Longrightarrow \quad - \alpha = W_\alpha(
 
 *Verify:* $\fg$ is a representation of $\mathfrak{sl}(2, \C)_α$.
 
-$$\xi \in \fg_\beta \quad \Longrightarrow \quad \ad_{h_\alpha}(\xi) = \beta({h_\alpha}) \xi,$$
-so $\beta({h_\alpha})$ is a weight (AKA eigenvalue) of $\ad_{h_\alpha}$.
+$$\xi \in \fg_\beta \quad \Longrightarrow \quad \ad_{\chi_\alpha}(\xi) = \beta({\chi_\alpha}) \xi,$$
+so $\beta({\chi_\alpha})$ is a weight (AKA eigenvalue) of $\ad_{\chi_\alpha}$.
 
 ---
 
-The weights of finite dimensional $\mathfrak{sl}(2, \C)$-modules are integers.
+### The weights of finite dimensional $\mathfrak{sl}(2, \C)$-modules are integers.
 
-Elements of $\fg_β$ have weight $\beta({h_\alpha}) = n$. 
+Elements of $\fg_β$ have weight $\beta({\chi_\alpha}) = n$. 
 
 Reminder: In $\mathfrak{sl}(2, \C), \ {}$  
-- $f^n$ is an isomorphism between $V[n], \ {}$ the space of vectors of weight $n$, and $V[-n]$. 
-- $e^n$ is an isomorphism between $V[-n]$ and $V[n]$. 
+- $\fsl^n$ is an isomorphism between $V[n], \ {}$ the space of vectors of weight $n$, and $V[-n]$. 
 
-Case 1.  $\ \ n > 0.$  
-If $\eta \in \mathfrak{sl}(2, \C)_α$ corresponds to $f$, then $\eta^n$ takes nonzero elements of $\fg_\beta$ to nonzero elements of $\fg_{\beta - n \alpha}$.
+- $\esl^n$ is an isomorphism between $V[-n]$ and $V[n]$. 
+<Spacer size = "2px"/>
 
-$\Longrightarrow \ W_\alpha(\beta) = β − nα \in \Phi$.
+Case 1.  $\ \ n > 0.$  <br/>
+If $\zeta \in \mathfrak{sl}(2, \C)_α$ corresponds to $\fsl$, then $\zeta^n$ takes nonzero elements of $\fg_\beta$ to nonzero elements of $\fg_{\beta - n \, \alpha}$.
 
-Case 2.  $\ \ n < 0.$  Use $\xi$, corresponding to $e$, in place of $\eta$.
+$\Longrightarrow \ W_\alpha(\beta) = β − n \, α \in \Phi$.
+<Spacer size = "2px"/>
+
+Case 2.  $\ \ n < 0.$   <br/>
+Use $\eta$, corresponding to $\esl$, in place of $\zeta$.
 
 ---
 
-***A few more facts about roots***
-
-(See your preferred text for proofs.)
+### A few more facts about roots
 
 - $α \in \Phi$ and $s \, \alpha \in \Phi \quad \Longrightarrow \quad s = \pm 1$.
 
-- $α, β \in \Phi$ and  $β \neq ±α \quad \Longrightarrow \quad$ 
-$$\bigoplus_{n \in \Z} \fg_{\beta + n \alpha}
-$$
+- $α, β \in \Phi$ and  $β \neq ±α \quad \Longrightarrow \quad  
+\bigoplus_{n \in \Z} \fg_{\beta + n \alpha}
+\quad{}$
 is an irreducible representation of $\mathfrak{sl}(2, \C)_α$.
 
 - If $α,β, α+β \in \Phi$, then 
 $$[\fg_α,\fg_β]= \fg_{α+β}.$$
 
-$~$
-$~$
-$~$
-$~$
+*Verify first claim (sketchy):*
+
+A few slides back, we defined the irreducible representation
+$$
+V = \C \, h_\alpha ⊕ \bigoplus_{k \in \Z, k \neq 0} \!\!\fg_{k\, \alpha}. \phantom{|^{\int^\int}_{\int_\int}}
+$$
+
+---
+
+$$
+V[2] = \fg_α = \C\ \eta, 
+$$
+where $\eta \in \mathfrak{sl}(2, \C)_α$ corresponds to $\esl \in \mathfrak{sl}(2, \C)$. 
+
+$\Longrightarrow \quad \ad_\eta : \fg_α → \fg_{2α}\ {}$ is zero. 
+
+In an irreducible representation, $\ker\ \esl$ is the highest weight subspace, so the highest weight of $V$ is $2$.
+
+Hence
+$$
+V = \fg_{−α} ⊕ \C \, \chi_α ⊕ \fg_α, 
+$$
+so the only integer multiples of $α$ that are roots are $±α$. 
+
+(See your preferred text for proofs.)
 
 ---
 
 ### Abstract root systems
 
-If $\bbE$ is a Euclidean space, and $R$ is a finite set of vectors in $\bbE$ satisfying
+If $(\mathbb{E}, \langle \ , \ \rangle)$ is a Euclidean space, and $R$ is a finite set of vectors in $\mathbb{E}$ satisfying
 
-1. $\text{span}\, R = \bbE$,
+1. $\text{span}\, R = \mathbb{E}$,
+
 2. $\alpha \in R \quad \Longrightarrow \quad s \, \alpha \in R \ \ \Longleftrightarrow \ \ s = \pm 1$,
+
 3. for any $\alpha \in R$, reflection $W_\alpha$ in the hyperplane $\alpha^\perp$ maps $R$ to itself, and
+
 4. for any $\alpha, \beta \in R$, 
 $$
 n_{\beta \alpha} := 2 \frac {\langle \beta, \alpha \rangle}{\langle \alpha, \alpha \rangle} \in {\mathbb Z},
 $$
 then $R$ is called an *abstract root system*.
-$~$
-Root spaces of complex semisimple Lie algebras are abstract root spaces. 
 
----
+Root spaces of complex semisimple Lie algebras are abstract root spaces. 
 
 ---
 
 ### Highest weight vectors
 
-We can choose a linear functional $\ell: \fh \to \R$ that partitions the roots into *positive* and *negative* roots:
+We can choose a linear functional $\ell: \ft \to \R$ that partitions the roots into *positive* and *negative* roots:
 $$
-\Phi = \Phi_+ \cup \Phi_-, \qquad \text{where} \qquad R_+ := \{ \alpha \in \Phi: \ell(\alpha) > 0 \}.
+\Phi = \Phi_+ \cup \Phi_-, \qquad \text{where} \qquad \Phi_+ := \{ \alpha \in \Phi: \ell(\alpha) > 0 \}.
 $$
 This partition is called an *ordering of the roots*.
-$~$
-Let $V$ be a $\fg$-module.  An eigenvector $v \in V$ of the action of $\fh$ satisfying
+
+Let $V$ be a $\fg$-module.  An eigenvector $v \in V$ of the action of $\ft$ satisfying
 $$
 v \in \cap_{\alpha \in \Phi_+} \ker \rho(\alpha)
 $$
 is called a *highest weight vector of* $V$.
-$~$
-Every finite-dimensional representation $V$ of a semisimple complex Lie algebra possesses a highest weight vector.
-$~$
 
+Every finite-dimensional representation $V$ of a semisimple complex Lie algebra possesses a highest weight vector.
+
+<!--
 ---
+
+## FIX
 
 For any semisimple complex Lie algebra $\fg$,
 - the subspace $W$ of $V$ generated by the images of a highest weight vector v
 E R- is an irreducible under successive applications of root spaces 9/1 for P
 subrepresentation;
+
 - an irreducible representation possesses a unique highest weight vector up to rescaling.
-a
+
+---
+
+### Classical semisimple complex algebras
+
+$A_n : \ \ \mathfrak {sl}(n+1, \C)$
+
+$B_n : \ \ \mathfrak {so}(2 \, n+1, \C)$
+
+$C_n : \ \ \mathfrak {sp}(2 \, n, \C)$
+
+$D_n : \ \ \mathfrak {so}(2 \, n, \C), n > 1$
+<Spacer size="2px"/>
+
+***Combining root systems:*** If $R_1 ⊂ \mathbb{E}_1$ and $R_2 ⊂ \mathbb{E}_2$ are two root systems, then 
+$$
+R = R_1 ⊔R_2 ⊂ \mathbb{E}_1 ⊕\mathbb{E}_2, 
+$$
+with inner product on $\mathbb{E}_1 ⊕\mathbb{E}_2$ such that $\mathbb{E}_1$ and $\mathbb{E}_2$ are orthogonal, is a root system.
+<Spacer size="2px"/>
+
+A root system $R$ is called *reducible* if it can be written in the form $R = R_1 ⊔ R_2$, with $R_1 ⊥ R_2$. <br/>
+$R$ is *irreducible* if it is not reducible.
 
 -->
+
+---
+
+### Rank of a finite dimensional Lie algebra, regular elements
+
+$\operatorname{rank} \fg$ is the dimension of a Cartan subalgebra of $\fg$. <br/>
+(All Cartan subalgebras of $\fg$ have the same dimension.)
+
+Let $\nu(\xi)$ denote the multiplicity of $0$ as a generalized eigenvalue of $\ad_\xi$.
+
+$\xi \in \fg$ is *regular* if $\nu(\xi) = \operatorname{rank} \fg$.
+<Spacer size="2px"/>
+
+***Claim:*** $\fg$ complex $\ \ \Longrightarrow \ \ {}$ the set of regular elements is connected, open, and dense in $\fg$.
+
+<Spacer size="2px"/>
+
+***Claim:*** If $\fg$ is a SSFDC Lie algebra, $\operatorname{rank} \fg$ equals the minimum of $\nu: \fg \to \mathbb{N}$. 
+<Spacer size="2px"/>
+
+*Neither claim will be proven here.*
+
+<!--
+---`
+
+### Example: Rank and regular element calculations for  $\fg =\mathfrak{sl}(n, \C)$
+
+Let $N_j$ denote the $n \times n$ matrix with $1$'s on the $j$-th superdiagonal and $0$'s elsewhere (e.g., $N_j$ is the $n \times n$ Jordan block with eigenvalue $0$).
+
+  has multiplicity $n - 1$.
+
+Let $\xi \in \fg$ have eigenvalues $\lambda_i$. Then eigenvalues of $\operatorname{ad} x$ are $\lambda_i-\lambda_j, i, j=1 \ldots n$; thus, $n(x) \geq n$ with the equality iff all $\lambda_i$ are distinct. Therefore, $\operatorname{rank}(\mathfrak{g l}(n, \mathbb{C}))=n$ and $x \in \mathfrak{g} \mathfrak{l}(n, \mathbb{C})$ is regular iff its eigenvalues are distinct (in which case it must be diagonalizable). A minor modification of this argument shows that $\operatorname{rank}(\mathfrak{sl}(n, \C))= n - 1$ and $\xi \in \mathfrak{sl}(n, \C)$ is regular iff its eigenvalues are distinct.
+
+-->
+
+
+---
+layout: image-right
+image: "/Images/rank2rootSystems.png"
+backgroundSize: 80%
+---
+
+### Possible rank 2 root systems
+
+$$
+\begin{array}{|c|c|c|c|}
+\hline
+n_{αβ} & n_{βα} & \frac {|α|^{2\phantom{\!\!\!\!\!\!|^X}}}{|β|^2} & \varphi \\[7pt]
+\hline 
+0 & 0 & \phantom{\int^\int} &  \frac π 2\\[7pt]
+1 & 1 &  1& \frac {π} 3  \\[7pt] 
+-1 &  −1 & 1&  \frac {2π} 3  \\[7pt]
+2 & 1 & 2 & \frac {π} 4  \\[7pt]
+−2 &  −1 & 2  & \frac {3 π} 4  \\[7pt] 
+3 & 1 & 3 & \frac {5 π} 6  \\[7pt] 
+- 3 &  −1 & 3 & \frac {π} 6 \\[7pt]  
+\hline
+\end{array}
+$$
+
+---
+layout: image-right
+image: "/Images/positiveRootsA2.png"
+backgroundSize: 80%
+---
+
+### Positive roots
+
+Since the negative of a root must also be a root, we can compress our bookkeeping:
+
+We can choose a linear functional $\ell: \ft \to \R$ that partitions the roots into *positive* and *negative* roots:
+$$
+R = R_+ \cup R_-, 
+$$
+where
+$$
+ R_+ := \{ \alpha \in R: \ell(\alpha) > 0 \}. \phantom{X_{\int_\int}}
+$$
+<Spacer size = "5px"/>
+
+This partition is called an *ordering of the roots*, or *polarization*.
+
+Example at right: $A_2 = \mathfrak {sl}(3, \C)$.
+
+<!--
+<p align="center">
+  <img alt="diagram of positive and simple roots" src="/Images/positiveandSimpleRoots.png" width="375" >
+</p>
+-->
+
+----
+
+### The Weyl group
+
+The *Weyl group* $W$ is the finite subgroup of the orthogonal group $O(\mathbb{E})$ generated by the reflections $\phi_\alpha, \alpha \in R$.
+<Spacer size="2px"/>
+
+***Claim:*** The root system $R$ is invariant under the action of $W$. For any $w∈W$ and $α∈R,\ {}$ 
+$$
+\phi_{w(α)} =w\, \phi_α\, w^{−1}.
+$$
+<Spacer size="2px"/>
+
+*Verify:* Since reflections are orthogonal, $W ⊂ O(\mathbb{E})$. 
+
+$\text{span}\, R = \mathbb{E} \quad \Longrightarrow \quad{}$ the identity element in the group generated by the $\phi_\alpha$'s must be the identity element of $O(\mathbb{E})$, so $W$ is a subgroup of $O(\mathbb{E})$.
+
+$R$ finite $\quad \Longrightarrow \quad \text{Aut}(R)\ {}$ finite $\quad \Longrightarrow \quad W \ {}$ finite.
+
+The last assertion is a reflection thing.
+
+---
+
+### Weyl chambers
+
+A Weyl chamber is a connected component of $\, \mathbb{E}\backslash \! \lp \cup_{\alpha \in R} \, \alpha^\perp \rp$. 
+<Spacer size="1px"/>
+
+There is a bijection between polarizations and Weyl chambers:
+$$
+C \mapsto \{α∈R : \langle α, v \rangle>0, v∈C \}
+$$
+and
+$$
+R_+ \mapsto \{ v∈ \mathbb{E} : \langle α, v \rangle >0 \quad \forall \ α∈R_+\}
+$$
+<Spacer size="1px"/>
+
+The Weyl chamber determined by $R_+$ is called the *positive Weyl chamber* 
+(with respect to the polarization $R = R_+ \cup R_-$ ).
+<Spacer size="1px"/>
+
+The Weyl group acts transitively on the set of Weyl chambers.
+
+If $C$ and $\tilde C$ are adjacent Weyl chambers separated by the hyperplane $\alpha^\perp, \ 
+\phi_α(C) = \tilde C.$
+
+---
+
+#### A rank 2 example: Weyl chambers for $A_2 = \mathfrak {sl}(3, \C)$
+<Spacer size="10px"/>
+
+<p align="center">
+  <img alt="WeylChamberA2" src="/Images/WeylChambersA2.png" width="300" >
+</p>
+<Spacer size="1px"/>
+
+$\alpha_1$ and $\alpha_2$ are the simple roots in this polarization.<br/> 
+(Guess/conjecture the definition of a simple root from this and the following examples.) 
+
+---
+
+#### More rank 2 examples: Weyl chambers for $A_1 \cup A_1$ and $B_2$
+<Spacer size="10px"/>
+
+<p align="center">
+  <img alt="WeylChamberA2" src="/Images/WeylChambers_A1UA1_B2.png" width="650" >
+</p>
+<Spacer size="1px"/>
+
+
+$\alpha_1$ and $\alpha_2$ are the simple roots in these polarizations. 
+
+---
+
+#### A rank 3 example: Weyl chambers for $A_1 \cup A_1 \cup A_1$ 
+<p align="center">
+  <img alt="WeylChamberA2" src="/Images/WeylChambers_A1UA1UA1_side_by_side.png" width="700" >
+</p>
+
+<!--
+$\alpha_1$, $\alpha_2$, and $\alpha_2$ are the simple roots in these polarizations.
+-->
+The positive Weyl Chamber is shown in the right hand image. $\alpha_1$, $\alpha_2$, and $\alpha_2$ are the simple roots.
+
+---
+
+### Simple roots and Dynkin diagrams
+
+A root $α ∈ R^+$ is called *simple* if it can not be written as a sum of two positive roots.
+
+Denote the set of simple roots by $Π ⊂ R^+$. 
+
+Every positive root can be written as a sum of simple roots.
+The Weyl group is generated by reflections determined by simple roots.
+
+If $α, β ∈ R^+$ are simple roots, then $\ \langle α, β \rangle ≤ 0$.
+
+A *Dynkin diagram* is a graph describing the set $\Pi$ of simple roots, with one vertex for each simple root.
+
+The number of edges encodes the angle between simple roots:  $\ \frac {2 \pi} 3$: 1, $\ \frac {3 \pi} 4$: 2, $\ \frac {5 \pi} 6$: 3.
+
+An arrow points to the shorter root if the root length ratio is contrained and $\neq 1$.
+
+---
+
+### Dynkin diagrams of the classical semisimple complex algebras
+
+- $A_n : \ \ \mathfrak {sl}(n+1, \C)$
+
+- $B_n : \ \ \mathfrak {so}(2 \, n+1, \C)$
+
+- $C_n : \ \ \mathfrak {sp}(2 \, n, \C)$
+
+- $D_n : \ \ \mathfrak {so}(2 \, n, \C), n > 1\phantom{X_{\int_\int}}$
+<Spacer size="5px"/>
+
+<p align="center">
+  <img alt="classical Dynkin diagrams" src="/Images/classicalDynkinDiagrams.png" width="450" >
+</p>
+
+---
+
+### Some isomorphic algebras
+
+$A_{1} ≃  B_{1} ≃  C_{1}, \qquad{}$ i.e. $\quad \ \mathfrak {sl}(2, \C) ≃  \mathfrak {so}(3, \C) ≃ \mathfrak {sp}(1, \C)$
+
+$B_{2}≃ C_{2}, \qquad \qquad \ \ {}$ i.e. $\quad \ \mathfrak {so}(5, \C) ≃ \mathfrak {sp}(2, \C)$
+
+$D_{2}≃ A_{1}\times A_{1}, \qquad{}$ i.e. $\quad \ \mathfrak {so}(4, \C) ≃  \mathfrak {sl}(2, \C) \times \mathfrak {sl}(2, \C)$
+
+$D_{3}≃ A_{3}, \qquad\qquad \ \ {}$ i.e. $\quad \ \mathfrak {so}(6, \C) ≃  \mathfrak {so}(4, \C)$
+
+---
+
+### Exceptional Lie algebras
+
+The *exceptional Lie algebras* are five complex simple Lie algebras whose Dynkin diagrams are not those of any classical Lie algebra.
+
+<p align="center">
+  <img alt="exceptional Dynkin diagrams" src="/Images/exceptionalDynkinDiagrams.png" width="350" >
+</p>

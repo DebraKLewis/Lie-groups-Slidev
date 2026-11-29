@@ -1,5 +1,5 @@
 
-# Appendix A: Background definitions and results for manifolds
+# Background definitions and results for manifolds
 
 - [Smooth maps on manifolds](immersed-and-embedded-submanifolds): diffeomorphisms, submersions, immersions, and embeddings 
 
@@ -13,6 +13,8 @@
     - The Lie bracket of vector fields ([dynamic characterization](algebra-vector-fields-dynamic))
     - [Distributions](distributions)
     - [Integral manifolds and Frobenius' Theorem](integral-manifolds)
+
+ - [Compact operators on Hilbert spaces](compact-operators) (infinite dimensional manifolds aren't really background material)
 
 ---
 routeAlias: immersed-and-embedded-submanifolds
@@ -358,10 +360,6 @@ $$
 
 - $E = S^{2n + 1}, \ B = {\mathbb C} P^n, \,{}$ and $F = S^1 \simeq \{ z \in {\mathbb C} : |z| = 1 \}$. <br/>
 Since ${\mathbb C} P^1 \simeq S^2$, for $n = 1$ this is the Hopf fibration.
-
-# Appendix A': Background definitions and results for analysis
-
-- [Compact operators on Hilbers spaces](compact-operators)
 
 ---
 routeAlias: compact-operators

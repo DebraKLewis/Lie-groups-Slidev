@@ -1,4 +1,4 @@
-# Appendix B. Some proofs and calculations 
+# Some longish proofs and calculations 
 
 - [Induced representations on vector fields and one forms](representation-via-pushforward)
 
@@ -21,7 +21,7 @@
 
 ---
 
-### Appendix B. Table of Contents continued
+### Continuation of the table of contents of Some longish proofs and calculations 
 
 - [Momentum map of $M = T^*Q$ with a lifted $G$ action](momentum-map-cotangent-bundle)
 
