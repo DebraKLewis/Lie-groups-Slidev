@@ -159,12 +159,12 @@ Hence all maximal toral subalgebras of $\fg$ have the same dimension, called the
 
 A *root* $\alpha$ of a maximal toral subalgebra $\ft$ of $\fg$ is a nonzero element of $\, \ft^*\, {}$ with nontrivial *root space* 
 $$
-\fg_\alpha := \cap_{\zeta \in \fh} \ker \, S_\alpha(\zeta), \qquad \text{where} \qquad S_\alpha(\zeta) := \ad_\zeta -  \alpha(\zeta) \idm_{\!\fg}.
-%\setdef{\fg_\alpha} \xi \fg {\ad_\zeta(\xi) = \alpha(\zeta) \, \xi \ \ \forall \ \zeta \in \ft}.
+\fg_\alpha := \cap_{\xi \in \ft} \ker \, S_\alpha(\xi), \qquad \text{where} \qquad S_\alpha(\xi) := \ad_\xi -  \alpha(\xi) \idm_{\!\fg}.
+%\setdef{\fg_\alpha} \xi \fg {\ad_\xi(\xi) = \alpha(\xi) \, \xi \ \ \forall \ \xi \in \ft}.
 $$
 <Spacer size="5px"/>
 
-If $\Phi$ denotes the set of roots of $\fg$ w.r.t. $\ft$, the *root space decomposition of $\fg$ w.r.t. $\ft$* is 
+If $\Phi$ denotes the set of roots of $\fg$ with respect to $\ft$, the *root space decomposition of $\fg$ with respect to $\ft$* is 
 $$
 \fg = \ft \oplus \bigoplus_{\alpha \in \Phi} \fg_\alpha.
 $$
@@ -199,26 +199,29 @@ $$
 analogous to our previous use of $\phantom{|}^\sharp$ in the context of symplectic structures.
 
 ---
+routeAlias: construction-sl2C-alpha
+---
 
 ### Existence of subalgebras isomorphic to $\mathfrak{sl}(2, \C)$
 
 ***Claim:***
 
-1. $\alpha \in \Phi$, $\eta \in \fg_\alpha$, $\zeta \in \fg_{-\alpha} \ \ \Longrightarrow$
+1. $\alpha \in \Phi$, $\esla \in \fg_\alpha$, $\fsla \in \fg_{-\alpha} \ \ \Longrightarrow$
 $$
-[\eta, \zeta] = \kappa(\eta, \zeta) \alpha^\sharp. \phantom{X_{\int_\int}}
+[\esla, \fsla] = \kappa(\esla, \fsla) \alpha^\sharp. \phantom{X_{\int_\int}}
 $$
 
 2. $\alpha(\alpha^\sharp) \neq 0 \qquad \forall \ \alpha \in \Phi$
 
-3. Given $\alpha \in \Phi$ and $\eta \in \fg_\alpha, \ \ \exists \ \ \zeta \in \fg_{-\alpha}\ {}$ such that 
+3. Given $\alpha \in \Phi$ and $\esla \in \fg_\alpha, \ \ \exists \ \ \fsla \in \fg_{-\alpha}\ {}$ such that 
 $$
-[\eta, \zeta] = \kappa(\eta, \zeta) \alpha^\sharp = \frac 2 {\alpha(\alpha^\sharp)} \alpha^\sharp.
+\hsla := [\esla, \fsla] = \kappa(\esla, \fsla) \alpha^\sharp = \frac 2 {\alpha(\alpha^\sharp)} \alpha^\sharp.
 $$ 
+$\quad{}$In particular, $\alpha(\hsla) = 2$.
 
-4. $\eta, \zeta$ as above and $[\eta, \zeta]$ determine a three-dimensional simple subalgebra of $\fg$ isomorphic to $\mathfrak{sl}(2, \C)$:
+4. $\esla, \fsla, \hsla$ as above determine a three-dimensional simple subalgebra of $\fg$ isomorphic to $\mathfrak{sl}(2, \C)$:
 $$
-\eta \mapsto \esl, \qquad \zeta \mapsto \fsl, \sands [\eta, \zeta] \mapsto \hsl.
+\esla \mapsto \esl, \qquad \fsla \mapsto \fsl, \sands \hsla \mapsto \hsl.
 $$
 
 ---
@@ -226,24 +229,24 @@ $$
 #### Proof of 1. in the existence of subalgebras isomorphic to $\mathfrak{sl}(2, \C)$
 <Spacer size="5px"/>
 
-Given $\xi \in \ft$, $\eta \in \fg_\alpha$, and $\zeta \in \fg_{-\alpha}$, 
+Given $\xi \in \ft$, $0 \neq \esla \in \fg_\alpha$, and $\fsla \in \fg_{-\alpha}$, 
 $$
-\kappa(\xi, [\eta, \zeta] - \kappa(\eta, \zeta) \alpha^\sharp) =
-\kappa(\underbrace{[\xi, \eta]}_{\alpha(\xi)\eta}, \zeta) - \kappa(\eta, \zeta) \underbrace{\kappa(\xi,  \alpha^\sharp)}_{\alpha(\xi)} 
+\kappa(\xi, [\esla, \fsla] - \kappa(\esla, \fsla) \alpha^\sharp) =
+\kappa(\underbrace{[\xi, \esla]}_{\alpha(\xi)\esla}, \fsla) - \kappa(\esla, \fsla) \underbrace{\kappa(\xi,  \alpha^\sharp)}_{\alpha(\xi)} 
 = 0
 $$
-$\Longrightarrow \ \ \ft$ is orthogonal to $[\eta, \zeta] - \kappa(\eta, \zeta) \alpha^\sharp$.
+$\Longrightarrow \ \ \ft$ is orthogonal to $[\esla, \fsla] - \kappa(\esla, \fsla) \alpha^\sharp$.
 <Spacer size="5px"/>
 
-$$ \zeta \in \fg_{-\alpha} \quad \Longrightarrow \quad [\eta, \zeta] \in \fg_0 = \fh,\phantom{X^\int_\int}$$ 
+$$ \fsla \in \fg_{-\alpha} \quad \Longrightarrow \quad [\esla, \fsla] \in \fg_0 = \ft,\phantom{X^\int_\int}$$ 
 
-so nondegeneracy of $\kappa|_\ft \quad \Longrightarrow \quad [\eta, \zeta] - \kappa(\eta, \zeta) \alpha^\sharp = 0$.
-<Spacer size="5px"/>
+so nondegeneracy of $\kappa|_\ft \quad \Longrightarrow \quad [\esla, \fsla] - \kappa(\esla, \fsla) \alpha^\sharp = 0$.
+<Spacer size="5px"/> 
 
 Nondegeneracy of $\kappa$ and orthogonality of root spaces other than $\fg_{-\alpha}$ to $\fg_\alpha$
-$\ \ \Longrightarrow \ \ \exists \ \zeta \in \fg_\alpha$ satisfying
+$\ \ \Longrightarrow \ \ \exists \ \fsla \in \fg_{-\alpha}$ satisfying
 $$
-\kappa(\eta, \zeta) = 1, \qquad \text{and hence} \qquad [\eta, \zeta] = \alpha^\sharp.
+\kappa(\esla, \fsla) = 1, \qquad \text{and hence} \qquad [\esla, \fsla] = \alpha^\sharp.
 $$
 
 ---
@@ -253,16 +256,16 @@ $$
 
 Assume that $\alpha \neq 0$ and $\alpha(\alpha^\sharp) = 0$.
 
-$\eta \in \fg_\alpha$ and $\zeta \in \fg_{-\alpha} \quad \Longrightarrow$
+$\esla \in \fg_\alpha$ and $\fsla \in \fg_{-\alpha} \quad \Longrightarrow$
 $$
-\ad_{\alpha^\sharp}(\eta) = 0 = \ad_{\alpha^\sharp}(\zeta),
+\ad_{\alpha^\sharp}(\esla) = 0 = \ad_{\alpha^\sharp}(\fsla),
 $$
-so $\eta, \zeta, \alpha^\sharp$ form a solvable Lie algebra. 
+so $\esla, \fsla, \alpha^\sharp$ form a solvable Lie algebra. 
 
 Lie's Theorem $\ \ \Longrightarrow \ \ \exists \ {}$ basis of this algebra w.r.t. infinitesimal adjoint actions are all upper triangular.
 
 $$
-\ad_{\alpha^\sharp} = \ad_{[\eta, \zeta]} = [\ad_\eta, \ad_\zeta]
+\ad_{\alpha^\sharp} = \ad_{[\esla, \fsla]} = [\ad_\esla, \ad_\fsla]
 $$
 has a strictly upper triangular matrix representation w.r.t. this basis, so $\ad_{\alpha^\sharp}$ is nilpotent. 
 
@@ -273,76 +276,129 @@ $\alpha^\sharp \in \ft \ \ \Longrightarrow \ \ \alpha^\sharp$ is both semisimple
 #### Proof of 3. and 4. in the existence of subalgebras isomorphic to $\mathfrak{sl}(2, \C)$
 <Spacer size="5px"/>
 
-Rescaling the $\zeta \in \fg_{-\alpha}$ used above, and retaining the name, we have
+Rescaling the $\fsla \in \fg_{-\alpha}$ used above, and retaining the name, we have
 $$
-\chi_\alpha := [\eta, \zeta] = \frac 2 {\alpha(\alpha^\sharp)} \alpha^\sharp, \qquad \text{with} \qquad \alpha(\zeta)  = 2.
+\hsla := [\esla, \fsla] = \frac 2 {\alpha(\alpha^\sharp)} \alpha^\sharp, \qquad \text{with} \qquad \alpha(\fsla)  = 2.
 $$ 
 
-Hence $\ad_{\chi_\alpha}$ has eigenvectors $\eta, \zeta, \chi_\alpha$, with eigenvalues $2, -2, 0$.
+Hence $\ad_{\hsla}$ has eigenvectors $\esla, \fsla, \hsla$, with eigenvalues $2, -2, 0$.
 
-$\Longrightarrow \ \  \{\eta, \zeta, \chi_\alpha\}$ determine a subalgebra $\mathfrak{sl}(2, \C)_α$ of $\fg$ isomorphic to $\mathfrak{sl}(2, \C)$.
+$\Longrightarrow \ \  \{\esla, \fsla, \hsla\}$ determine a subalgebra $\mathfrak{sl}(2, \C)_α$ of $\fg$ isomorphic to $\mathfrak{sl}(2, \C)$.
 
----
-
-### $V = \C \, \chi_\alpha ⊕ \bigoplus_{k \in \Z, k \neq 0} \, \fg_{k\, \alpha}$ is an irreducible representation of $\mathfrak{sl}(2, \C)_α$ 
-
-$V$ has weight decomposition
-$$
-V[k] = \left \{ \eqa {\text{span}\{ \chi_\alpha \} & \qquad k = 0 \\
-0 \quad \ \ & \qquad k \ \text{odd} \\
-\fg_{k \, \alpha} \quad & \qquad 0 \neq k \ \text{even}} \right.
-$$
-
-See Kirillov for proof.
 <!--
-is 1D, which implies $V$ is irreducible.
---> 
-
 ---
 
-***Claim:***  
-- $\ \ \alpha, \beta \in \Phi \quad \Longrightarrow \quad \beta(\chi_\alpha) \in \Z$.
+### The weights of finite dimensional $\mathfrak{sl}(2, \C)_\alpha$-modules are integers.
 
-- $\ \ W_\alpha: \ft^* \to \ft^*$ given by
-$$
-W_\alpha(\mu) := \mu - 2 \, \mu(\chi_\alpha) \alpha
-$$
-$\qquad{}$ is a reflection, and takes roots to roots.
+***Claim:*** Elements of $\fg_β$ have weight $\beta({\hsla}) = n$. 
 
-In particular, $\alpha \in \Phi \quad \Longrightarrow \quad - \alpha = W_\alpha(\alpha) \in \Phi$.
+*Reminder:* If $V$ is a $\mathfrak{sl}(2, \C)$&ndash;module,  
+- $\fsl^{\!\!\!n}$ is an isomorphism between $V[n], \ {}$ the space of vectors of weight $n$, and $V[-n]$. 
 
-
-*Verify:* $\fg$ is a representation of $\mathfrak{sl}(2, \C)_α$.
-
-$$\xi \in \fg_\beta \quad \Longrightarrow \quad \ad_{\chi_\alpha}(\xi) = \beta({\chi_\alpha}) \xi,$$
-so $\beta({\chi_\alpha})$ is a weight (AKA eigenvalue) of $\ad_{\chi_\alpha}$.
-
----
-
-### The weights of finite dimensional $\mathfrak{sl}(2, \C)$-modules are integers.
-
-Elements of $\fg_β$ have weight $\beta({\chi_\alpha}) = n$. 
-
-Reminder: In $\mathfrak{sl}(2, \C), \ {}$  
-- $\fsl^n$ is an isomorphism between $V[n], \ {}$ the space of vectors of weight $n$, and $V[-n]$. 
-
-- $\esl^n$ is an isomorphism between $V[-n]$ and $V[n]$. 
+- $\esl^{\!\!\!n}$ is an isomorphism between $V[-n]$ and $V[n]$. 
 <Spacer size = "2px"/>
 
 Case 1.  $\ \ n > 0.$  <br/>
-If $\zeta \in \mathfrak{sl}(2, \C)_α$ corresponds to $\fsl$, then $\zeta^n$ takes nonzero elements of $\fg_\beta$ to nonzero elements of $\fg_{\beta - n \, \alpha}$.
+If $\fsla \in \mathfrak{sl}(2, \C)_α$ corresponds to $\fsl$, then $\fsla^n$ takes nonzero elements of $\fg_\beta$ to nonzero elements of $\fg_{\beta - n \, \alpha}$.
 
-$\Longrightarrow \ W_\alpha(\beta) = β − n \, α \in \Phi$.
+$\Longrightarrow \ \ β − n \, α \in \Phi$.
 <Spacer size = "2px"/>
 
 Case 2.  $\ \ n < 0.$   <br/>
-Use $\eta$, corresponding to $\esl$, in place of $\zeta$.
+Use $\esla$, corresponding to $\esl$, in place of $\fsla$.
+-->
 
 ---
 
-### A few more facts about roots
+### Weight space decomposition and irreducibility of $\, \C \, \hsla ⊕ \bigoplus_{k \in \Z, k \neq 0}\, \fg_{k\, \alpha}$ 
 
-- $α \in \Phi$ and $s \, \alpha \in \Phi \quad \Longrightarrow \quad s = \pm 1$.
+***Claim:*** $V = \C \, \hsla ⊕ \bigoplus_{k \in \Z, k \neq 0} \, \fg_{k\, \alpha}$ is an irreducible $\mathfrak{sl}(2, \C)_α$-module with weight decomposition
+$$
+\eqa{
+&V[2 \, k] = \fg_{k \, \alpha} \\[5pt]
+&V[2 \, k + 1] = \{0\},
+}
+$$
+
+<!--
+V[k] = \left \{ \eqa {\fg_{k \, \alpha} \quad & \qquad k \ \text{even} \\
+0 \quad \ \ & \qquad k \ \text{odd} }\right.,
+$$
+-->
+where $V[\lambda]$ denotes the weight space (eigenspace of $\ad_\hsla$) with weight (eigenvalue) $\lambda$.
+
+*Verify:* $[\fg_\alpha, \fg_\beta] \subseteq \fg_{\alpha + \beta}\ \ \Longrightarrow$
+<!--
+$\esla \approx \esl, \ \fsla \approx \fsl$, and $\hsla \approx \hsl \ \ \ \Longrightarrow$
+-->
+
+- $\ad_{\esla}(\fg_{k \, \alpha}) \subset \fg_{(k+1) \alpha},$ 
+
+- $\ad_\fsla(\fg_{k \, \alpha}) \subset \fg_{(k-1) \alpha}, \ {}$ and
+
+- $\ad_\esla(\fg_{-\alpha}) \cup \ad_\fsla(\fg_{\alpha}) \subset \fg_0 = \C \, \hsla$ 
+
+$\Longrightarrow \ \  V$ is a representation of $\mathfrak{sl}(2, \C)_\alpha$. 
+
+---
+
+#### Sketch of proof of the weight space decomposition of $V = \C \, \hsla ⊕ \bigoplus_{k \in \Z, k \neq 0} \, \fg_{k\, \alpha}$
+<Spacer size="10px"/>
+
+*Reminder:* Given $\alpha \in \ft^*$, 
+$$
+\fg_\alpha = \cap_{\xi \in \ft} \, \text{ker} \, S_\alpha(\xi),
+\qquad \text{where} \quad S_\alpha(\xi) = \ad_\xi - \alpha(\xi) \, \text{id}_\fg.
+$$
+
+In the case at hand, $\ft = \C \, \hsla$. 
+
+By construction of $V$, 
+$$
+V[0] = \fg_0 = \ker \, \ad_{\hsla} = \C \, \hsla.
+$$
+[$\alpha(\hsla) = 2$](construction-sl2C-alpha) $\ \ \Longrightarrow \ \ {}$ 
+$$
+\eqa{
+\fg_{k \, \alpha} &= \text{ker} \, S_{k \, \alpha}(\hsla) \\
+&= \text{ker} \,(\ad_\hsla - (2 \, k) \, \text{id}_\fg) \\
+&= V[2 \, k]
+}
+$$
+$\Longrightarrow \ \ {}$ each root space $\fg_{k\, \alpha}$ is a weight space with weight $2 \, k$.
+
+---
+
+#### Second slide of sketch of proof of the weight space decomposition of $V$
+<Spacer size="10px"/>
+
+All terms in the direct sum $V = \C \, \hsla ⊕ \bigoplus_{k \in \Z, k \neq 0} \, \fg_{k\, \alpha}$ are accounted for as weight spaces with even weights, so
+$V[2 \, k + 1] = \{0\} \quad \forall \ k \in \Z$.
+<Spacer size="1px"/>
+
+[Complete reducibility of $\mathfrak{sl}(2, \C)$-modules](weight-decompositions) $\ \ \Longrightarrow \ \ V$ can be expressed as the direct sum of irreducible $\mathfrak{sl}(2, \C)$-modules $\tilde V_1, \ldots, \tilde V_\ell$. 
+
+Each $\tilde V_j$ has even weights $\, \{-n_j, 2 - n_j, \ldots, n_j - 2, n_j\}\, {}$ and one dimensional $\, \tilde V_j[0]$.
+
+$\Longrightarrow \quad \ell = \text{dim} \, V[0] = 1$
+
+$\Longrightarrow \quad V$ is irreducible.
+
+---
+
+### Properties of roots of a SSFDC Lie algebra with maximal toral subalgebra $\ft$
+
+- $\ \ \alpha, \beta \in \Phi \quad \Longrightarrow \quad \beta(\hsla) \in \Z$.
+
+- $\ \ \phi_\alpha: \ft^* \to \ft^*$ given by
+$$
+\phi_\alpha(\mu) := \mu - 2 \, \mu(\hsla) \alpha
+$$
+$\qquad{}$ is a reflection.
+
+- $\phi_\alpha(\Phi) \subseteq \Phi$.
+
+- $α \in \Phi\, {}$ and $\, s \, \alpha \in \Phi \quad \Longrightarrow \quad s = \pm 1$.
 
 - $α, β \in \Phi$ and  $β \neq ±α \quad \Longrightarrow \quad  
 \bigoplus_{n \in \Z} \fg_{\beta + n \alpha}
@@ -352,43 +408,99 @@ is an irreducible representation of $\mathfrak{sl}(2, \C)_α$.
 - If $α,β, α+β \in \Phi$, then 
 $$[\fg_α,\fg_β]= \fg_{α+β}.$$
 
-*Verify first claim (sketchy):*
+---
 
-A few slides back, we defined the irreducible representation
+#### Proofs of a few of the properties of roots of a SSFDC Lie algebra 
+<Spacer size="5px"/>
+
+*Verify:* 1. $\fg$ is a $\mathfrak{sl}(2, \C)_α$-module.
+
+$$\xi \in \fg_\beta \quad \Longrightarrow \quad \ad_{\hsla}(\xi) = \beta({\hsla}) \xi,$$
+so $\beta(\hsla)$ is a weight (AKA eigenvalue) of $\ad_{\hsla}$.
+<Spacer size="5px"/>
+
+4. The irreducible $\mathfrak{sl}(2, \C)_α$-module
 $$
-V = \C \, h_\alpha ⊕ \bigoplus_{k \in \Z, k \neq 0} \!\!\fg_{k\, \alpha}. \phantom{|^{\int^\int}_{\int_\int}}
+V = \C \, \hsla ⊕ \textstyle{\bigoplus_{k \in \Z, k \neq 0}} \,\fg_{k\, \alpha}
 $$
+has 
+$$
+V[2] = \fg_α = \C\ \esla, 
+$$
+where $\esla \in \mathfrak{sl}(2, \C)_α$ corresponds to $\esl \in \mathfrak{sl}(2, \C)$. 
+
+$\Longrightarrow \quad \ad_\esla : \fg_α → \fg_{2α}\ {}$ is zero. 
 
 ---
 
+#### Second slide of the proof of property 4. of roots of a SSFDC Lie algebra 
+<Spacer size="5px"/>
+
+In an irreducible $\mathfrak{sl}(2, \C)$-module, $\ker\ \esl$ is the highest weight subspace, and $\ker\ \fsl$ is the lowest weight subspace.
+
+The irreducible $\mathfrak{sl}(2, \C)_\alpha$-module $V$ inherits that weight space structure, so  
+
+- $\ker\, \ad_\esla = \fg_\alpha = V[2]$ is the highest weight subspace of $V$ and
+
+- $\ker\, \ad_\fsla = \fg_{-\alpha} = V[-2]$ is the lowest weight subspace of $V$.
+
+$\Longrightarrow$
 $$
-V[2] = \fg_α = \C\ \eta, 
+V = \fg_{−α} ⊕ \C \, \hsla ⊕ \fg_α, 
 $$
-where $\eta \in \mathfrak{sl}(2, \C)_α$ corresponds to $\esl \in \mathfrak{sl}(2, \C)$. 
+$\Longrightarrow\ \ {}$ the only integer multiples of $α$ that are roots are $±α$. 
+<Spacer size="5px"/>
 
-$\Longrightarrow \quad \ad_\eta : \fg_α → \fg_{2α}\ {}$ is zero. 
+(See your preferred text for the proofs of the other properties.)
 
-In an irreducible representation, $\ker\ \esl$ is the highest weight subspace, so the highest weight of $V$ is $2$.
+---
 
-Hence
-$$
-V = \fg_{−α} ⊕ \C \, \chi_α ⊕ \fg_α, 
-$$
-so the only integer multiples of $α$ that are roots are $±α$. 
+### Rank of a finite dimensional Lie algebra, regular elements
 
-(See your preferred text for proofs.)
+$\operatorname{rank} \fg$ is the dimension of a Cartan subalgebra of $\fg$. <br/>
+(All Cartan subalgebras of $\fg$ have the same dimension.)
 
+Given $\xi \in \fg$, let $\nu(\xi)$ denote the multiplicity of $0$ as a generalized eigenvalue of $\ad_\xi$.
+
+$\xi \in \fg$ is *regular* if $\nu(\xi) = \operatorname{rank} \fg$.
+<Spacer size="2px"/>
+
+***Claim:*** $\fg$ complex $\ \ \Longrightarrow \ \ {}$ the set of regular elements is connected, open, and dense in $\fg$.
+
+***Claim:*** If $\fg$ is a SSFDC Lie algebra, $\operatorname{rank} \fg$ equals the minimum of $\nu: \fg \to \mathbb{N}$. 
+<Spacer size="2px"/>
+
+*Neither claim will be proven here.*
+<Spacer size="2px"/>
+
+***Heads up!*** When moving between references, keep in mind that some of Kirillov's definitions differ from the 'standard' definitions, but agree if $\fg$ is a SSFDC Lie algebra.
+
+<!--
+---`
+
+### Example: Rank and regular element calculations for  $\fg =\mathfrak{sl}(n, \C)$
+
+Let $N_j$ denote the $n \times n$ matrix with $1$'s on the $j$-th superdiagonal and $0$'s elsewhere (e.g., $N_j$ is the $n \times n$ Jordan block with eigenvalue $0$).
+
+  has multiplicity $n - 1$.
+
+Let $\xi \in \fg$ have eigenvalues $\lambda_i$. Then eigenvalues of $\operatorname{ad} x$ are $\lambda_i-\lambda_j, i, j=1 \ldots n$; thus, $n(x) \geq n$ with the equality iff all $\lambda_i$ are distinct. Therefore, $\operatorname{rank}(\mathfrak{g l}(n, \mathbb{C}))=n$ and $x \in \mathfrak{g} \mathfrak{l}(n, \mathbb{C})$ is regular iff its eigenvalues are distinct (in which case it must be diagonalizable). A minor modification of this argument shows that $\operatorname{rank}(\mathfrak{sl}(n, \C))= n - 1$ and $\xi \in \mathfrak{sl}(n, \C)$ is regular iff its eigenvalues are distinct.
+
+-->
+
+---
+routeAlias: abstract-root-systems
 ---
 
 ### Abstract root systems
 
-If $(\mathbb{E}, \langle \ , \ \rangle)$ is a Euclidean space, and $R$ is a finite set of vectors in $\mathbb{E}$ satisfying
+If $(\mathbb{E}, \langle \ , \ \rangle)$ is a Euclidean space, and $R$ is a finite set of nonzero vectors in $\mathbb{E}$ satisfying
 
 1. $\text{span}\, R = \mathbb{E}$,
 
 2. $\alpha \in R \quad \Longrightarrow \quad s \, \alpha \in R \ \ \Longleftrightarrow \ \ s = \pm 1$,
 
-3. for any $\alpha \in R$, reflection $W_\alpha$ in the hyperplane $\alpha^\perp$ maps $R$ to itself, and
+3. for any $\alpha \in R$, reflection $\phi_\alpha$ in the hyperplane $\alpha^\perp$ maps $R$ to itself, and
 
 4. for any $\alpha, \beta \in R$, 
 $$
@@ -396,7 +508,15 @@ n_{\beta \alpha} := 2 \frac {\langle \beta, \alpha \rangle}{\langle \alpha, \alp
 $$
 then $R$ is called an *abstract root system*.
 
+The *rank* of an abstract root system is the dimension of $\mathbb{E}$.
+
 Root spaces of complex semisimple Lie algebras are abstract root spaces. 
+
+
+
+<!--
+
+MOVE?!?
 
 ---
 
@@ -416,7 +536,6 @@ is called a *highest weight vector of* $V$.
 
 Every finite-dimensional representation $V$ of a semisimple complex Lie algebra possesses a highest weight vector.
 
-<!--
 ---
 
 ## FIX
@@ -453,64 +572,92 @@ $R$ is *irreducible* if it is not reducible.
 
 -->
 
----
-
-### Rank of a finite dimensional Lie algebra, regular elements
-
-$\operatorname{rank} \fg$ is the dimension of a Cartan subalgebra of $\fg$. <br/>
-(All Cartan subalgebras of $\fg$ have the same dimension.)
-
-Let $\nu(\xi)$ denote the multiplicity of $0$ as a generalized eigenvalue of $\ad_\xi$.
-
-$\xi \in \fg$ is *regular* if $\nu(\xi) = \operatorname{rank} \fg$.
-<Spacer size="2px"/>
-
-***Claim:*** $\fg$ complex $\ \ \Longrightarrow \ \ {}$ the set of regular elements is connected, open, and dense in $\fg$.
-
-<Spacer size="2px"/>
-
-***Claim:*** If $\fg$ is a SSFDC Lie algebra, $\operatorname{rank} \fg$ equals the minimum of $\nu: \fg \to \mathbb{N}$. 
-<Spacer size="2px"/>
-
-*Neither claim will be proven here.*
-
-<!--
----`
-
-### Example: Rank and regular element calculations for  $\fg =\mathfrak{sl}(n, \C)$
-
-Let $N_j$ denote the $n \times n$ matrix with $1$'s on the $j$-th superdiagonal and $0$'s elsewhere (e.g., $N_j$ is the $n \times n$ Jordan block with eigenvalue $0$).
-
-  has multiplicity $n - 1$.
-
-Let $\xi \in \fg$ have eigenvalues $\lambda_i$. Then eigenvalues of $\operatorname{ad} x$ are $\lambda_i-\lambda_j, i, j=1 \ldots n$; thus, $n(x) \geq n$ with the equality iff all $\lambda_i$ are distinct. Therefore, $\operatorname{rank}(\mathfrak{g l}(n, \mathbb{C}))=n$ and $x \in \mathfrak{g} \mathfrak{l}(n, \mathbb{C})$ is regular iff its eigenvalues are distinct (in which case it must be diagonalizable). A minor modification of this argument shows that $\operatorname{rank}(\mathfrak{sl}(n, \C))= n - 1$ and $\xi \in \mathfrak{sl}(n, \C)$ is regular iff its eigenvalues are distinct.
-
--->
 
 
 ---
 layout: image-right
 image: "/Images/rank2rootSystems.png"
 backgroundSize: 80%
+routeAlias: rank-2-root-systems
 ---
 
 ### Possible rank 2 root systems
 
+Let $\theta$ denote the angle between $\alpha$ and $\beta$ <br/>
+*Reminder:* $n_{\beta \alpha} = 2 \, \frac {\langle \beta, \alpha \rangle}{\langle \alpha, \alpha \rangle} \in {\mathbb Z}$.
+
 $$
 \begin{array}{|c|c|c|c|}
 \hline
-n_{αβ} & n_{βα} & \frac {|α|^{2\phantom{\!\!\!\!\!\!|^X}}}{|β|^2} & \varphi \\[7pt]
+n_{αβ} & n_{βα} & \frac {|α|^{2\phantom{\!\!\!\!\!\!|^X}}}{|β|^2} & \theta \\[5pt]
 \hline 
-0 & 0 & \phantom{\int^\int} &  \frac π 2\\[7pt]
-1 & 1 &  1& \frac {π} 3  \\[7pt] 
--1 &  −1 & 1&  \frac {2π} 3  \\[7pt]
-2 & 1 & 2 & \frac {π} 4  \\[7pt]
-−2 &  −1 & 2  & \frac {3 π} 4  \\[7pt] 
-3 & 1 & 3 & \frac {5 π} 6  \\[7pt] 
-- 3 &  −1 & 3 & \frac {π} 6 \\[7pt]  
+0 & 0 & \phantom{\int^\int} &  \frac π 2\\[5pt]
+1 & 1 &  1& \frac {π} 3  \\[5pt] 
+-1 &  −1 & 1&  \frac {2π} 3  \\[5pt]
+2 & 1 & 2 & \frac {π} 4  \\[5pt]
+−2 &  −1 & 2  & \frac {3 π} 4  \\[5pt] 
+3 & 1 & 3 & \frac {5 π} 6  \\[5pt] 
+- 3 &  −1 & 3 & \frac {π} 6 \\[5pt]  
 \hline
 \end{array}
 $$
+
+---
+
+#### Calculations for the rank 2 root systems table
+<Spacer size="12px"/>
+
+$$
+n_{\beta \alpha} = \textstyle{2 \, \frac {\langle \beta, \alpha \rangle}{\langle \alpha, \alpha \rangle}
+= 2 \,  \frac {|\beta|}{|\alpha|} \cos \theta}
+$$
+$\Longrightarrow \qquad \qquad \qquad \qquad \qquad \qquad \quad
+n_{\beta \alpha} \, n_{\alpha \beta} = 4 \, \cos^2 \theta \geq 0$
+
+$\Longrightarrow \qquad \qquad \qquad \qquad \quad 
+|\cos \theta| = \smallfrac 1 2 {\sqrt{n_{\beta \alpha} n_{\alpha \beta}}} 
+\in \left \{\textstyle{ 0, \frac 1 2, \frac 1 {\sqrt{2}}, \frac {\sqrt{3}} 2} \right \}
+$
+
+$\Longrightarrow \qquad \qquad \qquad \qquad \quad 
+\frac \theta \pi \in \left \{ \smallfrac 1 6, \smallfrac 1 4, \smallfrac 1 3, \smallfrac 1 2, \smallfrac 2 3,  \smallfrac 3 4, \smallfrac 5 6 \right \}.
+$
+
+*Note:* $\alpha$ and $\beta$ can't be parallel, since they span a two dimensional space.
+<Spacer size="1px"/>
+
+$n_{\alpha \beta} = 1 = n_{\beta \alpha}\quad \Longrightarrow \quad \cos \theta = \smallfrac 1 2 \quad \Longrightarrow \quad \theta = \smallfrac \pi 3 \quad \Longrightarrow \quad |\alpha| = |\beta|$,
+
+$n_{\alpha \beta} = -1 = n_{\beta \alpha}\quad \Longrightarrow \quad \cos \theta = - \smallfrac 1 2 \quad \Longrightarrow \quad \theta = \smallfrac {2 \, \pi} 3 \quad \Longrightarrow \quad |\alpha| = |\beta|$,
+
+$n_{\alpha \beta} = 2, \ n_{\beta \alpha} = 1 \quad \Longrightarrow \quad \cos \theta = \smallfrac 1 {\sqrt{2}} \quad \Longrightarrow \quad \theta = \smallfrac {\pi} 4\quad \Longrightarrow \quad |\alpha| = \sqrt{2} \, |\beta|$,
+
+and so on.
+
+---
+
+#### Sums and differences of roots in rank 2 root systems
+<Spacer size="12px"/>
+
+***Claim:*** Let $\alpha, \beta$ be nonproportional roots in a rank 2 root system.  
+- $\langle \alpha, \beta \rangle > 0 \quad \Longrightarrow \quad \alpha-\beta\,{}$ is a root.
+
+- $\langle \alpha, \beta \rangle<0 \quad \Longrightarrow \quad \alpha+\beta\,{}$ is a root.
+
+*Verify:*  $\langle \alpha, \beta \rangle > 0 \quad \Longrightarrow \quad n_{\alpha \beta} > 0 \quad{}$
+[$\Longrightarrow$](rank-2-root-systems) &nbsp; &nbsp; at least one of $n_{\alpha \beta}, n_{\beta \alpha}$ equals 1.
+<Spacer size="1px"/>
+
+If $n_{\alpha \beta} = 1$, then reflection across the line perpendicular to $\beta$ takes $\, \alpha\,{}$ to $\, \alpha - n_{\alpha \beta} \beta = \alpha-\beta$. <br/>
+[Such reflections take roots to roots](abstract-root-systems), so $\, \alpha-\beta \in \Phi$. 
+
+If $n_{\beta \alpha} = 1$, then the previous calculation $\ \ \ \Longrightarrow \ \ \ \beta-\alpha \in \Phi$. <br/>
+Reflection across the line perpendicular to $\beta - \alpha$ takes $\beta-\alpha$ to its negative, [so](abstract-root-systems) $\, \alpha-\beta \in \Phi$.
+
+<Spacer size="1px"/>
+
+If $\langle \alpha, \beta \rangle<0$, replacing $\beta$ with $-\beta$ reduces the proof to the previous case.
+
 
 ---
 layout: image-right
@@ -546,22 +693,76 @@ Example at right: $A_2 = \mathfrak {sl}(3, \C)$.
 
 ### The Weyl group
 
-The *Weyl group* $W$ is the finite subgroup of the orthogonal group $O(\mathbb{E})$ generated by the reflections $\phi_\alpha, \alpha \in R$.
+The *Weyl group* ${\mathcal W}$ is the group generated by the reflections $\{ \phi_\alpha \, : \,  \alpha \in R\}$, where $\phi_\alpha$ denotes reflection across the hyperplane $\alpha^\perp$.
+<Spacer size="1px"/>
+
+***Claim:*** 
+
+1. ${\mathcal W}$ is a subgroup of $\, \text{Sym}(R)$, where $\, \text{Sym}(R)$ denotes the group of permutations of $R$, and a subgroup of the orthogonal group $O(\mathbb{E})$.
+
+2. If $R$ is invariant under the action of $w \in GL(\mathbb{E})$, then 
+$$
+w\, \phi_α\, w^{−1} = \phi_{w(α)} \qquad \qquad \forall \ \ \alpha \in R
+$$
+and 
+$$
+\langle w(\alpha), w(\beta) \rangle = \langle \alpha, \beta \rangle \qquad \qquad \forall \ \ \alpha, \beta \in R.
+$$
+
+
+---
+
+#### Proof of the properties of the Weyl group
+<Spacer size="12px"/>
+
+*Verify:* 1. follows immediately from the third property of an [abstract root system](abstract-root-systems), which implies the root system $R$ is invariant under the action of ${\mathcal W}$.
+
+Reflections are orthogonal, so ${\mathcal W} ⊂ O(\mathbb{E})$. 
+<Spacer size="5px"/>
+
+<!--
+$R\ {}$ finite $\quad \Longrightarrow \quad \text{Aut}(R)\ {}$ finite $\quad \Longrightarrow \quad {\mathcal W} \ {}$ finite.
+
+$\text{span}\, R = \mathbb{E} \quad \Longrightarrow \quad{}$ the identity element in the group generated by the $\phi_\alpha$'s must be the identity element of $O(\mathbb{E})$, so ${\mathcal W}$ is a subgroup of $O(\mathbb{E})$.
+-->
+
+2. Given $w \in GL(\mathbb{E})$ such that $w(R) \subseteq R$, and $\alpha, \beta \in R$, $w(\beta) \in R \ \ \Longrightarrow$
+$$
+\eqa{
+\lp w \phi_\alpha w^{-1} \rp(w(\beta)) &= w (\phi_\alpha(\beta)) \\
+&= w (\beta - n_{\beta \alpha} \alpha) \\
+&= w(\beta) - n_{\beta \alpha} w(\alpha) \in R.
+}
+$$
+<!--
+Invertibility of $w$ and $w(R) \subseteq R \ \ \Longrightarrow \ \ w(R) = R$.
+-->
+In particular, 
+
+- $\beta \in \alpha^\perp \ \ \Longrightarrow \ \ \lp w \phi_\alpha w^{-1} \rp(w(\beta)) = w(\beta)$, so elements of $w(\alpha^\perp)$ are fixed by $w \phi_\alpha w^{-1}$, and 
+
+- $\lp w \phi_\alpha w^{-1} \rp(w(\alpha)) = - w(\alpha)$.
+
+---
+
+#### Second slide of the proof of the properties of the Weyl group
+<Spacer size="12px"/>
+
+***Algebraic result*** (not proved here): If $\tilde w \in GL(\mathbb{E})$ leaves $R$ invariant, fixes pointwise some hyperplane in $\mathbb{E}$, and takes some nonzero $\gamma \in R$ to its negative, then $\tilde w = \phi_\gamma$. 
+
+That result $\ \ \Longrightarrow \ \ w \phi_\alpha w^{-1} = \phi_{w(\alpha)}$.
 <Spacer size="2px"/>
 
-***Claim:*** The root system $R$ is invariant under the action of $W$. For any $w∈W$ and $α∈R,\ {}$ 
 $$
-\phi_{w(α)} =w\, \phi_α\, w^{−1}.
+\eqa{
+0 &= \lp \phi_{w(\alpha)} - w \, \phi_\alpha w^{-1} \rp(w(\beta)) \\
+&= \phi_{w(\alpha)}(w(\beta)) - w(\phi_\alpha(\beta)) \\
+&= \lp w(\beta) - 2\, \langle w(\beta), w(\alpha) \rangle w(\alpha) \rp
+- \lp w(\beta) - 2\, \langle \beta, \alpha \rangle w(\alpha) \rp \\
+&= 2 \lp \langle w(\beta), w(\alpha) \rangle - \langle \beta, \alpha \rangle \rp w(\alpha)
+}
 $$
-<Spacer size="2px"/>
-
-*Verify:* Since reflections are orthogonal, $W ⊂ O(\mathbb{E})$. 
-
-$\text{span}\, R = \mathbb{E} \quad \Longrightarrow \quad{}$ the identity element in the group generated by the $\phi_\alpha$'s must be the identity element of $O(\mathbb{E})$, so $W$ is a subgroup of $O(\mathbb{E})$.
-
-$R$ finite $\quad \Longrightarrow \quad \text{Aut}(R)\ {}$ finite $\quad \Longrightarrow \quad W \ {}$ finite.
-
-The last assertion is a reflection thing.
+$\Longrightarrow \ \ \langle w(\beta), w(\alpha) \rangle = \langle \beta, \alpha \rangle \quad \ \forall \ \alpha, \beta \in R$.
 
 ---
 

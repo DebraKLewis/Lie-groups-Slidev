@@ -463,6 +463,8 @@ Every finite-dimensional irreducible $\fg$-module is isomorphic to $V_n$ for som
 We can construct an infinite-dimensional $\fg$-module with basis $\{ v^0, v^1, \ldots \}. \ \ {}$ (Theorem 4.59 in Kirillov.)
 
 ---
+routeAlias: weight-decompositions
+---
 
 ### Weight decompositions of $\fg$-modules
 
