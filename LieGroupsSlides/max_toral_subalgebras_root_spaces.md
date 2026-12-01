@@ -468,19 +468,28 @@ $\xi \in \fg$ is *regular* if $\nu(\xi) = \operatorname{rank} \fg$.
 $\qquad \ {}$ If $\fg$ is a SSFDC Lie algebra, $\operatorname{rank} \fg$ equals the minimum of $\nu: \fg \to \mathbb{N}.\phantom{\sum^{\int^\int}}$ 
 
 *Neither claim will be proven here.*
-<Spacer size="2px"/>
 
-<!--
 ---`
 
-### Example: Rank and regular element calculations for  $\fg =\mathfrak{sl}(n, \C)$
+### Example: Rank and regular element calculations for $\fg =\mathfrak{gl}(n, \C)$
 
-Let $N_j$ denote the $n \times n$ matrix with $1$'s on the $j$-th superdiagonal and $0$'s elsewhere (e.g., $N_j$ is the $n \times n$ Jordan block with eigenvalue $0$).
-has multiplicity $n - 1$.
+*In-class exercise: get started on these calculations. Informal exercise: finish them on your own.*
+<Spacer size="2px"/>
 
-Let $\xi \in \fg$ have eigenvalues $\lambda_i$. Then eigenvalues of $\operatorname{ad} x$ are $\lambda_i-\lambda_j, i, j=1 \ldots n$; thus, $n(x) \geq n$ with the equality iff all $\lambda_i$ are distinct. Therefore, $\operatorname{rank}(\mathfrak{g l}(n, \mathbb{C}))=n$ and $x \in \mathfrak{g} \mathfrak{l}(n, \mathbb{C})$ is regular iff its eigenvalues are distinct (in which case it must be diagonalizable). A minor modification of this argument shows that $\operatorname{rank}(\mathfrak{sl}(n, \C))= n - 1$ and $\xi \in \mathfrak{sl}(n, \C)$ is regular iff its eigenvalues are distinct.
+Show that if $\xi \in \mathfrak{gl}(n, \C)$ has eigenvalues $\lambda_1, \ldots, \lambda_n$ (possibly repeated), the eigenvalues of $\ad_\xi$ are 
+$$
+\lambda_i-\lambda_j, \qquad \qquad  i, j=1, \ldots, n.
+$$
 
--->
+Conclude that 
+
+- $\nu(\xi) \geq n$ 
+
+- $\nu(\xi) = n \ \ \ \Longleftrightarrow \ \ {}$ the eigenvalues of $\xi$ are distinct. 
+
+- $\operatorname{rank} \mathfrak{gl}(n, \mathbb{C}) = n$ 
+
+- $\xi \in \mathfrak{g} \mathfrak{l}(n, \mathbb{C})$ is regular $\ \ \Longleftrightarrow \ \ {}$ its eigenvalues are distinct.
 
 ---
 routeAlias: abstract-root-systems
