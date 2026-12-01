@@ -476,16 +476,16 @@ $\qquad \ {}$ If $\fg$ is a SSFDC Lie algebra, $\operatorname{rank} \fg$ equals 
 *In-class exercise: get started on these calculations. Informal exercise: finish them on your own.*
 <Spacer size="2px"/>
 
-Show that if $\xi \in \mathfrak{gl}(n, \C)$ has eigenvalues $\lambda_1, \ldots, \lambda_n$ (possibly repeated), the eigenvalues of $\ad_\xi$ are 
+Show that if $\xi \in \mathfrak{gl}(n, \C)$ is diagonalizable, with eigenvalues $\lambda_1, \ldots, \lambda_n$ (possibly repeated), the eigenvalues of $\ad_\xi$ are 
 $$
 \lambda_i-\lambda_j, \qquad \qquad  i, j=1, \ldots, n.
 $$
 
+Conclude that $\nu(\xi) \geq n$, and that $\nu(\xi) = n \ \ \Longleftrightarrow \ {}$ the eigenvalues of $\xi$ are distinct.
+
+Show/use that if $\xi$ *isn't* diagonalizable, $\nu(\xi)$ equals the sum of the squares of the algebraic multiplicities of the distinct eigenvalues of $\xi$.
+
 Conclude that 
-
-- $\nu(\xi) \geq n$ 
-
-- $\nu(\xi) = n \ \ \ \Longleftrightarrow \ \ {}$ the eigenvalues of $\xi$ are distinct. 
 
 - $\operatorname{rank} \mathfrak{gl}(n, \mathbb{C}) = n$ 
 
