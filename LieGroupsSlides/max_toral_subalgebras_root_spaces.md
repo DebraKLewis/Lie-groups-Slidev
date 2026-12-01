@@ -477,7 +477,7 @@ $\qquad \ {}$ If $\fg$ is a SSFDC Lie algebra, $\operatorname{rank} \fg$ equals 
 
 Let $N_j$ denote the $n \times n$ matrix with $1$'s on the $j$-th superdiagonal and $0$'s elsewhere (e.g., $N_j$ is the $n \times n$ Jordan block with eigenvalue $0$).
 
-  has multiplicity $n - 1$.
+has multiplicity $n - 1$.
 
 Let $\xi \in \fg$ have eigenvalues $\lambda_i$. Then eigenvalues of $\operatorname{ad} x$ are $\lambda_i-\lambda_j, i, j=1 \ldots n$; thus, $n(x) \geq n$ with the equality iff all $\lambda_i$ are distinct. Therefore, $\operatorname{rank}(\mathfrak{g l}(n, \mathbb{C}))=n$ and $x \in \mathfrak{g} \mathfrak{l}(n, \mathbb{C})$ is regular iff its eigenvalues are distinct (in which case it must be diagonalizable). A minor modification of this argument shows that $\operatorname{rank}(\mathfrak{sl}(n, \C))= n - 1$ and $\xi \in \mathfrak{sl}(n, \C)$ is regular iff its eigenvalues are distinct.
 
