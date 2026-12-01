@@ -369,7 +369,7 @@ $$
 v^k : = \smallfrac {\fsl^k}{k!} \cdot v \qquad \quad k≥0.
 $$
 
-***Claim:*** $e \cdot v = 0, \ {}$ 
+***Claim:*** $\esl \cdot v = 0, \ {}$ 
 $$
 k >0 \quad \Longrightarrow \quad \esl \cdot v^k =(λ−k+1)v^{k−1} \qquad \quad \forall \ k >0,$$
 $$
@@ -438,6 +438,8 @@ $$
 -->
 
 
+---
+routeAlias: constructing-irreducible-sl2C-modules
 ---
 
 ### Constructing irreducible $\fg$-modules

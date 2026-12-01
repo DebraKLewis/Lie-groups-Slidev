@@ -142,17 +142,6 @@ the Jordan decomposition $\ \Longrightarrow\ {}$ every element of $\fg$ is nilpo
 Existence of nonzero semisimple elements implies that semisimple Lie algebras have nontrivial toral subalgebras.
 $\fg$ finite dimensional $\ \ \Longrightarrow\ \ \exists \ {}$ of a maximal toral subalgebra.
 
-
----
-
-### Properties of maximal toral subalgebras of a SSFDC Lie algebra $\fg$
-
-*This slide needs to be filled in!*
-
-All maximal toral subalgebras of $\fg$ are conjugate w.r.t. $\ \Ad(\fg), \ {}$ the adjoint group of $\fg$.
-
-Hence all maximal toral subalgebras of $\fg$ have the same dimension, called the *rank* of $\fg$.
-
 ---
 
 ### Roots and root spaces of a SSFDC Lie algebra $\fg$
@@ -186,8 +175,8 @@ Since $\fg = \ft \oplus \bigoplus_{\alpha \in \Phi} \fg_\alpha \ {}$ and $\ft$ i
 
 $\alpha(\zeta) = 0 \quad \forall \ \alpha \in \Phi \quad \Longrightarrow \quad \ad_\zeta = 0 \quad \Longrightarrow \quad \zeta = 0$.
 
-Nondegeneracy of $\kappa$ and orthogonality w.r.t. $\kappa$ of $\fg_\alpha$ and $\fg_\beta$ for $\alpha + \beta \neq 0$ imply 
-$- \alpha \in \Phi$ if $\alpha \in \Phi$.
+Nondegeneracy of $\kappa$ and orthogonality  of $\fg_\alpha$ and $\fg_\beta$ with respect to $\kappa$ for $\alpha + \beta \neq 0$ <br/>
+$\Longrightarrow \ \ \ - \alpha \in \Phi\ {}$ if $\alpha \in \Phi. \phantom{\int^\int}$
 <Spacer size="5px"/>
 
 The root space decomposition reveals subalgebras of $\fg$ isomorphic to $\mathfrak{sl}(2, \C)$.
@@ -262,12 +251,12 @@ $$
 $$
 so $\esla, \fsla, \alpha^\sharp$ form a solvable Lie algebra. 
 
-Lie's Theorem $\ \ \Longrightarrow \ \ \exists \ {}$ basis of this algebra w.r.t. infinitesimal adjoint actions are all upper triangular.
+Lie's Theorem $\ \ \Longrightarrow \ \ \exists \ {}$ basis of this algebra with respect to infinitesimal adjoint actions are all upper triangular.
 
 $$
 \ad_{\alpha^\sharp} = \ad_{[\esla, \fsla]} = [\ad_\esla, \ad_\fsla]
 $$
-has a strictly upper triangular matrix representation w.r.t. this basis, so $\ad_{\alpha^\sharp}$ is nilpotent. 
+has a strictly upper triangular matrix representation with respect to this basis, so $\ad_{\alpha^\sharp}$ is nilpotent. 
 
 $\alpha^\sharp \in \ft \ \ \Longrightarrow \ \ \alpha^\sharp$ is both semisimple and nilpotent, and hence equals 0, which contradicts $\alpha \neq 0$.
 
@@ -308,6 +297,8 @@ Case 2.  $\ \ n < 0.$   <br/>
 Use $\esla$, corresponding to $\esl$, in place of $\fsla$.
 -->
 
+---
+routeAlias: weight-decomposition-sum-root-spaces
 ---
 
 ### Weight space decomposition and irreducibility of $\, \C \, \hsla ⊕ \bigoplus_{k \in \Z, k \neq 0}\, \fg_{k\, \alpha}$ 
@@ -388,24 +379,24 @@ $\Longrightarrow \quad V$ is irreducible.
 
 ### Properties of roots of a SSFDC Lie algebra with maximal toral subalgebra $\ft$
 
-- $\ \ \alpha, \beta \in \Phi \quad \Longrightarrow \quad \beta(\hsla) \in \Z$.
+1. $\ \alpha, \beta \in \Phi \quad \Longrightarrow \quad \beta(\hsla) \in \Z$.
 
-- $\ \ \phi_\alpha: \ft^* \to \ft^*$ given by
+2. $\ \fg_\alpha$ is one dimensional for any root $\alpha$.
+
+3. $\ \phi_\alpha: \ft^* \to \ft^*$ given by
 $$
 \phi_\alpha(\mu) := \mu - 2 \, \mu(\hsla) \alpha
 $$
-$\qquad{}$ is a reflection.
+$\qquad{}$ is a reflection taking roots to roots. In particular, $\phi_\alpha(\alpha) = - \alpha$.
 
-- $\phi_\alpha(\Phi) \subseteq \Phi$.
+4. $\ α \in \Phi\, {}$ and $\, s \, \alpha \in \Phi \quad \Longrightarrow \quad s = \pm 1$.
 
-- $α \in \Phi\, {}$ and $\, s \, \alpha \in \Phi \quad \Longrightarrow \quad s = \pm 1$.
-
-- $α, β \in \Phi$ and  $β \neq ±α \quad \Longrightarrow \quad  
+5. $\ α, β \in \Phi$ and  $β \neq ±α \quad \Longrightarrow \quad  
 \bigoplus_{n \in \Z} \fg_{\beta + n \alpha}
 \quad{}$
 is an irreducible representation of $\mathfrak{sl}(2, \C)_α$.
 
-- If $α,β, α+β \in \Phi$, then 
+6. &nbsp;If $α,β, α+β \in \Phi$, then 
 $$[\fg_α,\fg_β]= \fg_{α+β}.$$
 
 ---
@@ -419,24 +410,27 @@ $$\xi \in \fg_\beta \quad \Longrightarrow \quad \ad_{\hsla}(\xi) = \beta({\hsla}
 so $\beta(\hsla)$ is a weight (AKA eigenvalue) of $\ad_{\hsla}$.
 <Spacer size="5px"/>
 
-4. The irreducible $\mathfrak{sl}(2, \C)_α$-module
-$$
-V = \C \, \hsla ⊕ \textstyle{\bigoplus_{k \in \Z, k \neq 0}} \,\fg_{k\, \alpha}
-$$
-has 
+2. $V = \C \, \hsla ⊕ \bigoplus_{k \in \Z, k \neq 0} \, \fg_{k\, \alpha}$ [is an irreducible 
+$\mathfrak{sl}(2, \C)_\alpha$ module with weight spaces $V[2 \, k] = \fg_{k \, \alpha}$](weight-decomposition-sum-root-spaces) . 
+
+[Irreducible $\mathfrak{sl}(2, \C)$-modules have one dimensional weight 
+spaces](constructing-irreducible-sl2C-modules), and irreducible $\mathfrak{sl}(2, \C)_α$-modules inherit this property.
+<Spacer size="5px"/>
+
+4. The irreducible $\mathfrak{sl}(2, \C)_α$-module $V$ as above has 
 $$
 V[2] = \fg_α = \C\ \esla, 
 $$
 where $\esla \in \mathfrak{sl}(2, \C)_α$ corresponds to $\esl \in \mathfrak{sl}(2, \C)$. 
-
-$\Longrightarrow \quad \ad_\esla : \fg_α → \fg_{2α}\ {}$ is zero. 
 
 ---
 
 #### Second slide of the proof of property 4. of roots of a SSFDC Lie algebra 
 <Spacer size="5px"/>
 
-In an irreducible $\mathfrak{sl}(2, \C)$-module, $\ker\ \esl$ is the highest weight subspace, and $\ker\ \fsl$ is the lowest weight subspace.
+Hence $\ad_\esla : \fg_α → \fg_{2α}\ {}$ is zero. 
+
+In an irreducible $\mathfrak{sl}(2, \C)$-module, $\ker\ \esl$ (respectively $\fsl$) is the highest (resp. lowest) weight subspace.
 
 The irreducible $\mathfrak{sl}(2, \C)_\alpha$-module $V$ inherits that weight space structure, so  
 
@@ -449,7 +443,7 @@ $$
 V = \fg_{−α} ⊕ \C \, \hsla ⊕ \fg_α, 
 $$
 $\Longrightarrow\ \ {}$ the only integer multiples of $α$ that are roots are $±α$. 
-<Spacer size="5px"/>
+<Spacer size="1px"/>
 
 (See your preferred text for the proofs of the other properties.)
 
@@ -457,23 +451,24 @@ $\Longrightarrow\ \ {}$ the only integer multiples of $α$ that are roots are $�
 
 ### Rank of a finite dimensional Lie algebra, regular elements
 
-$\operatorname{rank} \fg$ is the dimension of a Cartan subalgebra of $\fg$. <br/>
-(All Cartan subalgebras of $\fg$ have the same dimension.)
+***Heads up!*** Keep in mind that some of Kirillov's definitions differ from the 'standard' definitions, but agree if $\fg$ is a SSFDC Lie algebra.
+
+***Claim:*** All Cartan subalgebras of $\fg$ are conjugate with respect to $\ \Ad(\fg), \,{}$ the adjoint group of $\fg$, and hence have the same dimension.
+<br/>
+*Proof:* See Theorem 6.55 in Kirillov. $\phantom{\sum^\int}$
+
+$\operatorname{rank} \fg$ is the dimension of the Cartan subalgebras of $\fg$. 
 
 Given $\xi \in \fg$, let $\nu(\xi)$ denote the multiplicity of $0$ as a generalized eigenvalue of $\ad_\xi$.
 
 $\xi \in \fg$ is *regular* if $\nu(\xi) = \operatorname{rank} \fg$.
 <Spacer size="2px"/>
 
-***Claim:*** $\fg$ complex $\ \ \Longrightarrow \ \ {}$ the set of regular elements is connected, open, and dense in $\fg$.
-
-***Claim:*** If $\fg$ is a SSFDC Lie algebra, $\operatorname{rank} \fg$ equals the minimum of $\nu: \fg \to \mathbb{N}$. 
-<Spacer size="2px"/>
+***Claim:*** $\fg$ complex $\ \ \Longrightarrow \ \ {}$ the set of regular elements is connected, open, and dense in $\fg$.<br/>
+$\qquad \ {}$ If $\fg$ is a SSFDC Lie algebra, $\operatorname{rank} \fg$ equals the minimum of $\nu: \fg \to \mathbb{N}.\phantom{\sum^{\int^\int}}$ 
 
 *Neither claim will be proven here.*
 <Spacer size="2px"/>
-
-***Heads up!*** When moving between references, keep in mind that some of Kirillov's definitions differ from the 'standard' definitions, but agree if $\fg$ is a SSFDC Lie algebra.
 
 <!--
 ---`
@@ -494,25 +489,24 @@ routeAlias: abstract-root-systems
 
 ### Abstract root systems
 
-If $(\mathbb{E}, \langle \ , \ \rangle)$ is a Euclidean space, and $R$ is a finite set of nonzero vectors in $\mathbb{E}$ satisfying
+If $(\mathbb{E}, \langle \ , \ \rangle)$ is a Euclidean space, and $R$ is a finite set of nonzero vectors in $\mathbb{E}$ satisfies conditions 1-3 of
 
 1. $\text{span}\, R = \mathbb{E}$,
 
-2. $\alpha \in R \quad \Longrightarrow \quad s \, \alpha \in R \ \ \Longleftrightarrow \ \ s = \pm 1$,
+2. for any $\alpha \in R$, reflection $\phi_\alpha$ in the hyperplane $\alpha^\perp$ maps $R$ to itself, and
 
-3. for any $\alpha \in R$, reflection $\phi_\alpha$ in the hyperplane $\alpha^\perp$ maps $R$ to itself, and
-
-4. for any $\alpha, \beta \in R$, 
+3. for any $\alpha, \beta \in R$, 
 $$
 n_{\beta \alpha} := 2 \frac {\langle \beta, \alpha \rangle}{\langle \alpha, \alpha \rangle} \in {\mathbb Z},
 $$
-then $R$ is called an *abstract root system*.
+4. $\alpha \in R \quad \Longrightarrow \quad s \, \alpha \in R \ \ \Longleftrightarrow \ \ s = \pm 1$,
 
-The *rank* of an abstract root system is the dimension of $\mathbb{E}$.
+$R$ is called an *(abstract) root system*. 
+If $R$ satisfies all four conditions, $R$ is a *reduced root system*
 
-Root spaces of complex semisimple Lie algebras are abstract root spaces. 
+The *rank* of an root system is the dimension of $\mathbb{E}$.
 
-
+Root systems of SSFDC Lie algebras are reduced root spaces with rank equal to that of the algebra. 
 
 <!--
 
@@ -547,6 +541,7 @@ subrepresentation;
 
 - an irreducible representation possesses a unique highest weight vector up to rescaling.
 
+-->
 ---
 
 ### Classical semisimple complex algebras
@@ -558,21 +553,16 @@ $B_n : \ \ \mathfrak {so}(2 \, n+1, \C)$
 $C_n : \ \ \mathfrak {sp}(2 \, n, \C)$
 
 $D_n : \ \ \mathfrak {so}(2 \, n, \C), n > 1$
-<Spacer size="2px"/>
+<Spacer size="1px"/>
 
 ***Combining root systems:*** If $R_1 ⊂ \mathbb{E}_1$ and $R_2 ⊂ \mathbb{E}_2$ are two root systems, then 
 $$
 R = R_1 ⊔R_2 ⊂ \mathbb{E}_1 ⊕\mathbb{E}_2, 
 $$
 with inner product on $\mathbb{E}_1 ⊕\mathbb{E}_2$ such that $\mathbb{E}_1$ and $\mathbb{E}_2$ are orthogonal, is a root system.
-<Spacer size="2px"/>
 
-A root system $R$ is called *reducible* if it can be written in the form $R = R_1 ⊔ R_2$, with $R_1 ⊥ R_2$. <br/>
-$R$ is *irreducible* if it is not reducible.
-
--->
-
-
+A root system $R$ is called *reducible* if it can be written in the form $R = R_1 ⊔ R_2$, with $R_1 ⊥ R_2. \phantom{\int^\int}$ <br/>
+$R$ is *irreducible* if it is not reducible. $\phantom{\int^\int}$
 
 ---
 layout: image-right
@@ -581,7 +571,7 @@ backgroundSize: 80%
 routeAlias: rank-2-root-systems
 ---
 
-### Possible rank 2 root systems
+### Rank 2 reduced root systems
 
 Let $\theta$ denote the angle between $\alpha$ and $\beta$ <br/>
 *Reminder:* $n_{\beta \alpha} = 2 \, \frac {\langle \beta, \alpha \rangle}{\langle \alpha, \alpha \rangle} \in {\mathbb Z}$.
@@ -604,7 +594,7 @@ $$
 
 ---
 
-#### Calculations for the rank 2 root systems table
+#### Calculations for the rank 2 reduced root systems table
 <Spacer size="12px"/>
 
 $$
@@ -636,7 +626,7 @@ and so on.
 
 ---
 
-#### Sums and differences of roots in rank 2 root systems
+#### Sums and differences of roots in rank 2 reduced root systems
 <Spacer size="12px"/>
 
 ***Claim:*** Let $\alpha, \beta$ be nonproportional roots in a rank 2 root system.  
@@ -769,20 +759,17 @@ $\Longrightarrow \ \ \langle w(\beta), w(\alpha) \rangle = \langle \beta, \alpha
 ### Weyl chambers
 
 A Weyl chamber is a connected component of $\, \mathbb{E}\backslash \! \lp \cup_{\alpha \in R} \, \alpha^\perp \rp$. 
+
+The *positive Weyl chamber* (with respect to the polarization $R = R_+ \cup R_-$ ) is 
+$$
+C_+ := \{ v \in \mathbb{E} \ : \ \langle v, \alpha \rangle > 0 \quad \forall \ \ \alpha \in R_+ \}.
+$$ 
 <Spacer size="1px"/>
 
-There is a bijection between polarizations and Weyl chambers:
+There is a bijection between polarizations and Weyl chambers: $R_+$ determines a Weyl chamber $C_+$ as above, and designation of a Weyl chamber $C$ as positive determines a polarization
 $$
-C \mapsto \{α∈R : \langle α, v \rangle>0, v∈C \}
+R_+ := \{α∈R : \langle α, v \rangle>0 \quad \forall \ \ v∈C \}.
 $$
-and
-$$
-R_+ \mapsto \{ v∈ \mathbb{E} : \langle α, v \rangle >0 \quad \forall \ α∈R_+\}
-$$
-<Spacer size="1px"/>
-
-The Weyl chamber determined by $R_+$ is called the *positive Weyl chamber* 
-(with respect to the polarization $R = R_+ \cup R_-$ ).
 <Spacer size="1px"/>
 
 The Weyl group acts transitively on the set of Weyl chambers.
@@ -813,7 +800,6 @@ $\alpha_1$ and $\alpha_2$ are the simple roots in this polarization.<br/>
 </p>
 <Spacer size="1px"/>
 
-
 $\alpha_1$ and $\alpha_2$ are the simple roots in these polarizations. 
 
 ---
@@ -826,42 +812,110 @@ $\alpha_1$ and $\alpha_2$ are the simple roots in these polarizations.
 <!--
 $\alpha_1$, $\alpha_2$, and $\alpha_2$ are the simple roots in these polarizations.
 -->
-The positive Weyl Chamber is shown in the right hand image. $\alpha_1$, $\alpha_2$, and $\alpha_2$ are the simple roots.
+The positive Weyl chamber is shown in the right hand image. $\alpha_1$, $\alpha_2$, and $\alpha_2$ are the simple roots.
+
+--- 
+
+### "Compressing" reduced root system data
+
+There are multiple ways to further compress/encode the information about root systems, and techniques for recovering&mdash;up to isomorphism&mdash;the Lie algebra from that data.
+
+Starting with a reduced root system $R$ and a polarization, we'll
+
+- extract the simple roots, 
+
+- construct the Cartan matrix from the integers $n_{\alpha \beta}$ associated to the simple roots, 
+
+- construct the Coxeter diagram, which graphically represents most of the information in the Cartan matrix, and then
+
+- construct the Dynkin diagram by 'decorating' the Coxeter diagram to indicate the relative magnitudes of the simple roots.
+<Spacer size="1px"/>
+
+We won't carry out the classification of the diagrams, or the reconstruction of the Lie algebra from the Dynkin diagram. (It gets technical and arguably a little tedious.)
 
 ---
 
-### Simple roots and Dynkin diagrams
+### Simple roots
 
-A root $α ∈ R^+$ is called *simple* if it can not be written as a sum of two positive roots.
+A root $α ∈ R^+$ is *simple* if it can not be written as the sum of two positive roots.
 
-Denote the set of simple roots by $Π ⊂ R^+$. 
+Denote the set of simple roots by $Π ⊂ R^+$.
+<Spacer size="1px"/>
 
-Every positive root can be written as a sum of simple roots.
-The Weyl group is generated by reflections determined by simple roots.
+***Properties of simple roots:***
 
-If $α, β ∈ R^+$ are simple roots, then $\ \langle α, β \rangle ≤ 0$.
+1. The simple roots span $\mathbb{E}$.
 
-A *Dynkin diagram* is a graph describing the set $\Pi$ of simple roots, with one vertex for each simple root.
+2. Every positive root can be written as a linear combination with positive integer coefficients of simple roots.
 
-The number of edges encodes the angle between simple roots:  $\ \frac {2 \pi} 3$: 1, $\ \frac {3 \pi} 4$: 2, $\ \frac {5 \pi} 6$: 3.
+3. The Weyl group is generated by reflections determined by simple roots.
 
-An arrow points to the shorter root if the root length ratio is contrained and $\neq 1$.
+4. If $α, β ∈ R^+$ are simple roots, then $\ \langle α, β \rangle ≤ 0$.
+
+<Spacer size="1px"/>
+
+See, e.g., Kirillov or Humphreys for the proofs.
 
 ---
 
-### Dynkin diagrams of the classical semisimple complex algebras
+### Cartan matrices
 
+Given the set $\, \Pi = \{\alpha_1, \ldots, \alpha_r \}$ of simple roots determined by a polarization of a reduced root system, define the *Cartan matrix* $A \in \Z^{r \times r}$ by setting
+$$
+a_{jk} := n_{\alpha_k \alpha_j} = 2 \, \frac{\langle \alpha_j, \alpha_k \rangle}{|\alpha_k|^2}.
+$$
+<Spacer size="1px"/>
+
+The following properties follow directly from the corresponding properties of $n_{\alpha_k \alpha_j}$:
+
+1. The diagonal entries of $A$ equal $2$.
+
+2. The off-diagonal entries are non-positive.
+
+3. $a_{jk}a_{kj} = 4 \, \cos^2 \theta_{jk}$, where $\theta_{jk}$ is the angle between $\alpha_k$ and $\alpha_j$.
+
+4. $\displaystyle \theta_{jk} \neq \frac \pi 2 \quad \Longrightarrow \quad\frac{a_{k j}}{a_{jk}} = \frac{|\alpha_j|^2}{|\alpha_k|^2}$.
+
+---
+
+#### Examples of Cartan matrices
+
+- $A_n = \mathfrak{sl}(n + 1, \C), n \geq 2 \quad{}$ 
+The $n \times n$ banded matrix $\,T\,{}$ with $2$'s on the diagonal, $-1$'s on the first super- and subdiagonals, and $0$'s elsewhere.<br/>
+(Matrix trivia: $T$ is the negative of the discrete difference matrix for the second  derivative.)$\phantom{x^{\int^\int}}$ 
+
+- $B_n = \mathfrak{so}(2 \, n + 1, \C), n \geq 2$: $\quad T - \ev_{n - 1}\ev_n^T$. 
+
+- $C_n = \mathfrak{sp}(2 \, n, \C), n \geq 2$: $\quad T - \ev_n\ev_{n - 1}^T$.
+
+- $D_n = \mathfrak{so}(2 \, n, \C), n \geq 3$: $\quad T + (\ev_{n - 1} - \ev_{n - 2})\ev_n^T + \ev_n(\ev_{n - 1} - \ev_{n - 2})^T$. 
+
+---
+
+### Coxeter and Dynkin diagrams
+
+A *Coxeter diagram* is a graph describing the set $\, \Pi\,{}$ of simple roots, with one vertex for each simple root.
+
+The number of edges encodes the angle between simple roots:  $\ 0 \mapsto \frac \pi 2, 1 \mapsto \frac {2 \pi} 3, \ 2 \mapsto \frac {3 \pi} 4, \ 3 \mapsto \frac {5 \pi} 6$.
+<Spacer size="1px"/>
+
+A *Dynkin diagram* is a modification of a Coxeter diagram, with the addition of the following: 
+<br/>
+an arrow points to the shorter root if the root length ratio is contrained and the lengths aren't equal.
+
+<!--
 - $A_n : \ \ \mathfrak {sl}(n+1, \C)$
-
+ 
 - $B_n : \ \ \mathfrak {so}(2 \, n+1, \C)$
 
 - $C_n : \ \ \mathfrak {sp}(2 \, n, \C)$
 
 - $D_n : \ \ \mathfrak {so}(2 \, n, \C), n > 1\phantom{X_{\int_\int}}$
+-->
 <Spacer size="5px"/>
 
 <p align="center">
-  <img alt="classical Dynkin diagrams" src="/Images/classicalDynkinDiagrams.png" width="450" >
+  <img alt="classical Dynkin diagrams" src="/Images/classicalDynkinDiagrams.png" width="425 " >
 </p>
 
 ---
