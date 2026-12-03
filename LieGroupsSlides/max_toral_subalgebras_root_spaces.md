@@ -896,7 +896,7 @@ The $n \times n$ banded matrix $\,T\,{}$ with $2$'s on the diagonal, $-1$'s on t
 
 - $C_n = \mathfrak{sp}(2 \, n, \C), n \geq 2$: $\quad T - \ev_n\ev_{n - 1}^T$.
 
-- $D_n = \mathfrak{so}(2 \, n, \C), n \geq 3$: $\quad T + (\ev_{n - 1} - \ev_{n - 2})\ev_n^T + \ev_n(\ev_{n - 1} - \ev_{n - 2})^T$. 
+- $D_n = \mathfrak{so}(2 \, n, \C), n \geq 4$: $\quad T + (\ev_{n - 1} - \ev_{n - 2})\ev_n^T + \ev_n(\ev_{n - 1} - \ev_{n - 2})^T$. 
 
 ---
 
