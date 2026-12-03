@@ -820,7 +820,7 @@ $\alpha_1$ and $\alpha_2$ are the simple roots in these polarizations.
 <!--
 $\alpha_1$, $\alpha_2$, and $\alpha_2$ are the simple roots in these polarizations.
 -->
-The positive Weyl chamber is shown in the right hand image. $\alpha_1$, $\alpha_2$, and $\alpha_2$ are the simple roots.
+The positive Weyl chamber is shown in the right hand image. $\alpha_1$, $\alpha_2$, and $\alpha_3$ are the simple roots.
 
 --- 
 
@@ -845,7 +845,7 @@ We won't carry out the classification of the diagrams, or the reconstruction of 
 
 ### Simple roots
 
-A root $α ∈ R^+$ is *simple* if it can not be written as the sum of two positive roots.
+A root $α ∈ R^+$ is *simple* if it cannot be written as the sum of two positive roots.
 
 Denote the set of simple roots by $Π ⊂ R^+$.
 <Spacer size="1px"/>
